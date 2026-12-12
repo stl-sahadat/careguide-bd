@@ -1,5 +1,7 @@
 node_modules/
-.npm-cache/
-.recon/
+.next/
+out/
+.env
+.env.local
 .DS_Store
 .wrangler/

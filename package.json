@@ -1,27 +1,27 @@
 {
-  "name": "careguidebd-local",
-  "version": "1.0.0",
+  "name": "careguide-bd",
+  "version": "2.0.0",
   "private": true,
-  "type": "module",
-  "description": "Fully offline local reproduction of https://careguidebd.com/ plus the reverse-engineering and verification toolchain used to build it.",
-  "engines": {
-    "node": ">=18"
-  },
+  "description": "Care Guide BD (careguidebd.com) - Next.js App Router, TypeScript, and MySQL web application",
   "scripts": {
-    "start": "node server.mjs",
-    "dev": "node server.mjs",
-    "mirror": "node scripts/mirror.mjs",
-    "localize": "node scripts/localize.mjs",
-    "fetch-api": "node scripts/fetch-api.mjs",
-    "refresh": "node scripts/refresh.mjs",
-    "render": "node scripts/render.mjs",
-    "smoke": "node scripts/smoke.mjs",
-    "functional": "node scripts/functional.mjs",
-    "compare": "node scripts/compare.mjs",
-    "verify": "node scripts/smoke.mjs && node scripts/functional.mjs",
-    "offline": "node scripts/offline.mjs"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "mysql2": "^3.11.5",
+    "next": "^15.2.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
   },
   "devDependencies": {
-    "puppeteer-core": "26.1.0"
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }
