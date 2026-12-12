@@ -47,7 +47,7 @@ export function CarePageShell({ bodyHtml }: CarePageShellProps) {
         };
         if (json.token) {
           localStorage.setItem('cg_admin_token', json.token);
-          window.location.href = '/dashboard/';
+          window.location.href = '/admin/';
           return;
         }
         let notice = form.querySelector<HTMLDivElement>('[data-form-notice]');
