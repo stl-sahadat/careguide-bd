@@ -1,0 +1,1279 @@
+1:"$Sreact.fragment"
+3:"/_next/static/chunks/2n1jmnj4vea6a.js"
+4:"GoogleTagManagerNoscript"
+5:I[13994,["$3"],"$4"]
+6:I[86048,["$3"],"default"]
+7:I[49987,["$3"],"default"]
+8:I[39756,["$3"],"default"]
+9:I[37457,["$3"],"default"]
+a:"/_next/static/chunks/2mw-opr9ua59v.js"
+b:I[59745,["$3","$a"],"default"]
+c:I[55362,["$3","$a"],"default"]
+d:"/_next/static/chunks/1_mmykoimqaln.js"
+e:"/_next/static/chunks/02jji9c1vwdyy.js"
+f:"/_next/static/chunks/2bgbg8ygp5qra.js"
+10:"/_next/static/chunks/35m0qhrso1q05.js"
+11:"/_next/static/chunks/2zcr_vnx5bujr.js"
+12:I[22016,["$3","$d","$e","$f","$10","$11"],""]
+13:I[13994,["$3"],"default"]
+15:I[39394,["$3","$d","$e","$f"],"default"]
+16:I[62453,["$3","$d","$e","$f"],"default"]
+17:I[5023,["$3","$d","$e","$f"],"default"]
+18:I[20325,["$3","$d","$e","$f"],"default"]
+19:I[90888,["$3","$d","$e","$f"],"default"]
+27:"ViewportBoundary"
+28:I[97367,["$3"],"$27"]
+2a:"MetadataBoundary"
+2b:I[97367,["$3"],"$2a"]
+2c:"$Sreact.suspense"
+2e:I[68027,["$3"],"default",1]
+:HL["/_next/static/chunks/3wjzjgrexed-k.css","style"]
+:HL["/_next/static/chunks/244tb_yx57_7_.css","style"]
+:HL["/_next/static/chunks/16hw15s49k5o1.css","style"]
+:HL["/_next/static/chunks/0jx7sm0ymcmvd.css","style"]
+:HL["/assets/css/font-faces.css?v=9825af1551","style"]
+:HL["/assets/css/tailwind.css?v=394d177cba","style",{"type":"text/css","media":"all"}]
+:HL["/assets/css/bootstrap-icons.subset.css?v=280c8101fe","style",{"type":"text/css","media":"all"}]
+:HL["/assets/css/theme.css?v=3b21b2712c","style",{"type":"text/css","media":"all"}]
+:HL["/assets/css/magnific-popup.css","style"]
+2:["$","link",null,{"rel":"stylesheet","href":"/assets/css/magnific-popup.css"}]
+1a:T846,{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://careguidebd.com/#organization","name":"Care Guide","alternateName":"Care Guide Bangladesh","url":"https://careguidebd.com/","logo":{"@type":"ImageObject","@id":"https://careguidebd.com/#logo","url":"https://careguidebd.com/assets/images/logo.png","contentUrl":"https://careguidebd.com/assets/images/logo.png","caption":"Care Guide"},"image":{"@id":"https://careguidebd.com/#logo"},"description":"BPO and IT-enabled services company supporting healthcare operations and digital technology.","email":"info@careguidebd.com","founder":{"@id":"https://careguidebd.com/nusrat-shova/#person"},"address":[{"@type":"PostalAddress","streetAddress":"51 Bir Uttam AK Khandakar Rd, Mohakhali","addressLocality":"Dhaka","postalCode":"1212","addressCountry":"BD"},{"@type":"PostalAddress","streetAddress":"8 Bir Uttam AK Khandakar Rd, Mohakhali","addressLocality":"Dhaka","postalCode":"1212","addressCountry":"BD"},{"@type":"PostalAddress","streetAddress":"91 Mohakhali C/A","addressLocality":"Dhaka","postalCode":"1212","addressCountry":"BD"}],"contactPoint":[{"@type":"ContactPoint","contactType":"general inquiries","email":"info@careguidebd.com"}],"knowsAbout":["Business Process Outsourcing","IT-enabled services","Healthcare administrative support","AI automation","Web Development","Digital Marketing","Back Office Support","Image/Video Editing","SEO"],"sameAs":["https://www.linkedin.com/company/care-guide-bd/"]},{"@type":"WebSite","@id":"https://careguidebd.com/#website","url":"https://careguidebd.com/","name":"Care Guide","alternateName":"Care Guide Bangladesh","description":"Care Guide is a BPO and IT-enabled services company in Dhaka, Bangladesh, supporting healthcare operations, back-office administration and AI automation.","publisher":{"@id":"https://careguidebd.com/#organization"},"inLanguage":"en"},{"@type":"Person","@id":"https://careguidebd.com/nusrat-shova/#person","name":"Nusrat Shova","url":"https://careguidebd.com/nusrat-shova/","jobTitle":"Founder & CEO","worksFor":{"@id":"https://careguidebd.com/#organization"}}]}22:X
+25:[["children",{"s":"__PAGE__","h":1024,"d":{"r":"$L26","p":false,"v":null}}]]
+23:[["children",{"s":{"n":"slug","t":"d","k":"video-editor-jobs-dhaka","s":[]},"h":1028,"d":{"r":"$L24","p":false,"v":"$22"},"c":"$Q25"}]]
+20:[["children",{"s":"blog","h":1036,"d":{"r":"$L21","p":false,"v":"$22"},"c":"$Q23"}]]
+1e:[["children",{"s":"(inner)","h":1032,"d":{"r":"$L1f","p":false,"v":null},"c":"$Q20"}]]
+14:[["children",{"s":"(site)","h":1032,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3wjzjgrexed-k.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/244tb_yx57_7_.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/_next/static/chunks/16hw15s49k5o1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/1_mmykoimqaln.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/02jji9c1vwdyy.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/2bgbg8ygp5qra.js","async":true,"nonce":"$undefined"}]],[["$","$L15",null,{}],["$","$L16",null,{}],["$","$L17",null,{}],["$","$L18",null,{}],["$","$L19",null,{}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$1a"}}],"$L1b","$L1c","$L1d"]]}],"p":false,"v":null},"c":"$Q1e"}]]
+0:{"P":null,"c":["","blog","video-editor-jobs-dhaka",""],"q":"","i":false,"t":{"t":{"s":"","h":1048,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/2n1jmnj4vea6a.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preconnect","href":"https://www.googletagmanager.com"}],["$","link",null,{"rel":"preconnect","href":"https://www.google-analytics.com"}],["$","link",null,{"rel":"preconnect","href":"https://connect.facebook.net"}],["$","link",null,{"rel":"preconnect","href":"https://res.cloudinary.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"rel":"stylesheet","href":"/assets/css/font-faces.css?v=9825af1551","precedence":"theme"}],["$","link",null,{"rel":"stylesheet","href":"/assets/css/tailwind.css?v=394d177cba","type":"text/css","media":"all","precedence":"theme"}],["$","link",null,{"rel":"stylesheet","href":"/assets/css/bootstrap-icons.subset.css?v=280c8101fe","type":"text/css","media":"all","precedence":"theme"}],["$","link",null,{"rel":"stylesheet","href":"/assets/css/theme.css?v=3b21b2712c","type":"text/css","media":"all","precedence":"theme"}],["$","link",null,{"rel":"preload","href":"/assets/css/magnific-popup.css","as":"style"}],["$","noscript",null,{"children":"$2"}]]}],["$","body",null,{"children":[["$","$L5",null,{}],["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$Lb",null,{}],["$","$Lc",null,{}],["$","div",null,{"className":"error-area","children":["$","div",null,{"className":"tw-container","children":["$","div",null,{"className":"tw-row","children":["$","div",null,{"className":"tw-col-lg-12","children":[["$","div",null,{"className":"error-thumb","children":["$","img",null,{"loading":"lazy","decoding":"async","width":500,"height":500,"className":"tw-h-auto","src":"/assets/images/resource/404.webp","alt":"Page not found"}]}],["$","div",null,{"className":"error-content","children":[["$","h2",null,{"children":[["$","span",null,{"children":"Sorry!"}]," Page Not Found"]}],["$","p",null,{"children":["We can't find that page! The page you are ",["$","br",null,{}],"looking for was never existed."]}]]}],["$","div",null,{"className":"error-search","children":[["$","input",null,{"type":"text","name":"search","placeholder":"Search"}],["$","button",null,{"children":["$","i",null,{"className":"bi bi-search"}]}]]}],["$","div",null,{"className":"error-button","children":["$","$L12",null,{"href":"/","children":[["$","i",null,{"className":"bi bi-house-door-fill"}],"Back To Home"]}]}]]}]}]}]}]],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3wjzjgrexed-k.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}],["$","$L13",null,{}]]}]]}],"p":false,"v":null},"c":"$Q14"},"h":{"r":["$","$1","h",{"children":[null,["$","$L28",null,{"children":"$L29"}],["$","$L2b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2c",null,{"name":"Next.Metadata","children":"$L2d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$2e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"gTvjJxJ0ouoXlu_WFtsc0"}
+2f:I[32095,["$3","$d","$e","$f"],"default"]
+30:I[84517,["$3","$d","$e","$f"],"default"]
+34:"LoadingBoundaryProvider"
+35:I[39756,["$3"],"$34"]
+37:I[97367,["$3"],"OutletBoundary"]
+1b:["$","$L2f",null,{}]
+1c:["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$Lb",null,{}],["$","$Lc",null,{}],["$","div",null,{"className":"error-area","children":["$","div",null,{"className":"tw-container","children":["$","div",null,{"className":"tw-row","children":["$","div",null,{"className":"tw-col-lg-12","children":[["$","div",null,{"className":"error-thumb","children":["$","img",null,{"loading":"lazy","decoding":"async","width":500,"height":500,"className":"tw-h-auto","src":"/assets/images/resource/404.webp","alt":"Page not found"}]}],["$","div",null,{"className":"error-content","children":[["$","h2",null,{"children":[["$","span",null,{"children":"Sorry!"}]," Page Not Found"]}],["$","p",null,{"children":["We can't find that page! The page you are ",["$","br",null,{}],"looking for was never existed."]}]]}],["$","div",null,{"className":"error-search","children":[["$","input",null,{"type":"text","name":"search","placeholder":"Search"}],["$","button",null,{"children":["$","i",null,{"className":"bi bi-search"}]}]]}],["$","div",null,{"className":"error-button","children":["$","$L12",null,{"href":"/","children":[["$","i",null,{"className":"bi bi-house-door-fill"}],"Back To Home"]}]}]]}]}]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]
+1d:["$","$L30",null,{}]
+1f:["$","$1","c",{"children":[null,[["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}],["$","div",null,{"className":"footer-middle style-two","children":[["$","div",null,{"className":"tw-container","children":["$","div",null,{"className":"footer-bg","children":[["$","div",null,{"className":"tw-row","children":[["$","div",null,{"className":"tw-col-lg-4 tw-col-sm-6","children":["$","div",null,{"className":"widget widgets-company-info !tw-mb-6 lg:!tw-mb-0","children":[["$","div",null,{"className":"company-info-desc !tw-pr-2","children":[["$","div",null,{"className":"widget-title as-h4","children":" About Us "}],["$","p",null,{"children":"Care Guide is a BPO and IT-enabled services company in Dhaka, Bangladesh, supporting healthcare operations, back-office administration and AI automation."}]]}],["$","div",null,{"className":"follow-company-icon","children":[["$","a",null,{"className":"social-icon-color","href":"https://www.facebook.com/CareGuideLLC","target":"_blank","rel":"noopener noreferrer","aria-label":"Follow Care Guide on Facebook","title":"Care Guide Facebook Page","children":[" ",["$","i",null,{"className":"bi bi-facebook"}]," "]}],["$","a",null,{"className":"social-icon-color","href":"https://www.linkedin.com/company/care-guide-bd/","target":"_blank","rel":"noopener noreferrer","aria-label":"connect with us on linkedin","title":"Care Guide Linkedin profile","children":[" ",["$","i",null,{"className":"bi bi-linkedin"}]," "]}],["$","a",null,{"className":"social-icon-color2","href":"https://www.instagram.com/care.guide.bd/","target":"_blank","rel":"noopener noreferrer","aria-label":"Follow us on Instagram","title":"Care Guide Instagram Profile","children":[" ",["$","i",null,{"className":"bi bi-instagram","children":" "}]," "]}],["$","a",null,{"className":"social-icon-color1","children":[" ",["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 16 16","className":"!tw-text-white text-xl hover:text-blue-500 transition","children":["$undefined",[["$","path","0",{"d":"M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}]]}],null]}]]}]}],["$","div",null,{"className":"tw-col-lg-2 tw-col-6","children":["$","div",null,{"className":"widget widget-nav-menu","children":[["$","div",null,{"className":"widget-title as-h4","children":"Company"}],["$","div",null,{"className":"menu-quick-link-content","children":["$","ul",null,{"className":"footer-menu","children":[["$","li",null,{"children":["$","$L12",null,{"href":"/","children":"Home"}]}],["$","li",null,{"children":["$","$L12",null,{"href":"/about/","children":"About Us"}]}],["$","li",null,{"children":["$","$L12",null,{"href":"/contact/","children":"Contact Us"}]}],["$","li",null,{"children":["$","$L12",null,{"href":"/service/","children":"Service"}]}],["$","li",null,{"children":["$","$L12",null,{"href":"/team/","children":" Our Team "}]}]]}]}]]}]}],["$","div",null,{"className":"tw-col-lg-2 tw-col-6","children":["$","div",null,{"className":"widget widget-nav-menu","children":[["$","div",null,{"className":"widget-title as-h4","children":" Services "}],["$","div",null,{"className":"menu-quick-link-content","children":["$","ul",null,{"className":"footer-menu","children":[["$","li",null,{"children":["$","$L12",null,{"href":"/service/web-development/","children":[" ","Web Development"]}]}],["$","li",null,{"children":["$","$L12",null,{"href":"/service/digital-marketing/","children":[" ","Digital Marketing"," "]}]}],["$","li",null,{"children":["$","$L12",null,{"href":"/service/back-office-support/","children":[" ","Back Office Support"," "]}]}],["$","li",null,{"children":["$","$L12",null,{"href":"/service/image-video-editing/","children":[" ","Image/Video Editing"," "]}]}],["$","li",null,{"children":["$","$L12",null,{"href":"/service/seo/","children":" SEO "}]}]]}]}]]}]}],["$","div",null,{"className":"tw-col-lg-2 tw-col-6","children":["$","div",null,{"className":"widget widget-nav-menu","children":[["$","div",null,{"className":"widget-title as-h4","children":" Policies "}],["$","div",null,{"className":"menu-quick-link-content","children":["$","ul",null,{"className":"footer-menu","children":[["$","li",null,{"children":["$","$L12",null,{"href":"/privacy-policy/","children":" Privacy Policy"}]}],["$","li",null,{"children":["$","$L12",null,{"href":"/terms-and-conditions/","children":[" ","Terms & Conditions"," "]}]}],"$L31"]}]}]]}]}]]}],"$L32"]}]}],"$L33"]}]]]}]
+21:["$","$L35",null,{"loading":[["$","div","l",{"className":"tw-flex tw-items-center tw-justify-center","style":{"minHeight":"100vh"},"role":"status","aria-label":"Loading","children":["$","div",null,{"className":"tw-spinner-border","style":{"color":"var(--cg-brand)"}}]}],[],null],"children":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]
+24:["$","$L35",null,{"loading":[["$","div","l",{"className":"tw-flex tw-items-center tw-justify-center","style":{"minHeight":"100vh"},"role":"status","aria-label":"Loading","children":["$","div",null,{"className":"tw-spinner-border","style":{"color":"var(--cg-brand)"}}]}],[],null],"children":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]
+26:["$","$1","c",{"children":["$L36",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0jx7sm0ymcmvd.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/35m0qhrso1q05.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/2zcr_vnx5bujr.js","async":true,"nonce":"$undefined"}]],["$","$L37",null,{"children":["$","$2c",null,{"name":"Next.MetadataOutlet","children":"$@38"}]}]]}]
+22:C
+31:["$","li",null,{"children":["$","$L12",null,{"href":"/disclaimer/","children":"Disclaimer"}]}]
+32:["$","div",null,{"className":"foorer-shape","children":[["$","div",null,{"className":"footer-thumb","children":["$","img",null,{"loading":"lazy","decoding":"async","width":174,"height":174,"className":"tw-h-auto","src":"/assets/images/resource/red-dot.png","alt":""}]}],["$","div",null,{"className":"footer-thumb1 bounce-animate2","children":["$","img",null,{"loading":"lazy","decoding":"async","width":247,"height":213,"className":"tw-h-auto","src":"/assets/images/resource/all-shape.png","alt":""}]}]]}]
+33:["$","div",null,{"className":"footer-bottom-area !tw-flex !tw-items-center","children":["$","div",null,{"className":"tw-container","children":["$","div",null,{"className":"tw-row !tw-flex !tw-items-center","children":[["$","div",null,{"className":"tw-col-md-4","children":["$","div",null,{"className":"consen-logo","children":["$","$L12",null,{"href":"/","className":"logo_thumb","aria-label":"Care Guide home","children":["$","img",null,{"loading":"lazy","decoding":"async","width":270,"height":68,"className":"tw-h-auto","src":"/assets/images/logo.png","alt":"Care Guide logo"}]}]}]}],["$","div",null,{"className":"tw-col-md-8","children":["$","div",null,{"className":"footer-bottom-content","children":["$","div",null,{"className":"footer-bottom-content-copy","children":["$","p",null,{"children":["© ",2026," ",["$","span",null,{"children":"Care Guide"}]," all rights reserved."]}]}]}]}]]}]}]}]
+29:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#1a1a2e"}]]
+36:["$","$2c",null,{"fallback":["$","div",null,{"className":"tw-flex tw-items-center tw-justify-center","style":{"minHeight":"100vh"},"role":"status","aria-label":"Loading","children":["$","div",null,{"className":"tw-spinner-border","style":{"color":"var(--cg-brand)"}}]}],"children":"$L39"}]
+2d:[["$","title","0",{"children":"Video Editor Jobs in Dhaka, Bangladesh | Care Guide"}],["$","meta","1",{"name":"description","content":"Explore video editor careers at Care Guide in Dhaka, Bangladesh. Learn Premiere Pro, After Effects, motion graphics, storytelling and how to apply online."}],["$","meta","2",{"name":"application-name","content":"Care Guide"}],["$","meta","3",{"name":"author","content":"Care Guide"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","5",{"name":"keywords","content":"Video Editor jobs in Dhaka, video editing jobs Bangladesh, Adobe Premiere Pro jobs, After Effects jobs, motion graphics jobs Dhaka, Video Editor portfolio, visual storytelling, social media video editing, YouTube video editing, Vyond animation, night shift Video Editor jobs, Care Guide careers"}],["$","meta","6",{"name":"robots","content":"index, follow"}],["$","meta","7",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","link","8",{"rel":"canonical","href":"https://careguidebd.com/blog/video-editor-jobs-dhaka/"}],["$","meta","9",{"name":"format-detection","content":"telephone=no, address=no, email=no"}],["$","meta","10",{"property":"og:title","content":"Video Editor Jobs in Dhaka, Bangladesh | Care Guide"}],["$","meta","11",{"property":"og:description","content":"Explore video editor careers at Care Guide in Dhaka, Bangladesh. Learn Premiere Pro, After Effects, motion graphics, storytelling and how to apply online."}],["$","meta","12",{"property":"og:url","content":"https://careguidebd.com/blog/video-editor-jobs-dhaka/"}],["$","meta","13",{"property":"og:site_name","content":"Care Guide"}],["$","meta","14",{"property":"og:locale","content":"en_US"}],["$","meta","15",{"property":"og:image","content":"https://careguidebd.com/og/blog/video-editor-jobs-dhaka.png"}],["$","meta","16",{"property":"og:image:type","content":"image/png"}],["$","meta","17",{"property":"og:image:width","content":"1200"}],["$","meta","18",{"property":"og:image:height","content":"630"}],["$","meta","19",{"property":"og:image:alt","content":"Video Editor Jobs in Dhaka, Bangladesh: Build Your Editing & Motion Graphics Career at Care Guide"}],["$","meta","20",{"property":"og:type","content":"article"}],["$","meta","21",{"property":"article:published_time","content":"2026-09-23T18:03:06.387Z"}],["$","meta","22",{"property":"article:modified_time","content":"2026-12-04T22:17:54.865Z"}],["$","meta","23",{"property":"article:author","content":"Care Guide"}],["$","meta","24",{"property":"article:tag","content":"Video Editor jobs in Dhaka"}],["$","meta","25",{"property":"article:tag","content":"video editing jobs Bangladesh"}],["$","meta","26",{"property":"article:tag","content":"Adobe Premiere Pro jobs"}],["$","meta","27",{"property":"article:tag","content":"After Effects jobs"}],["$","meta","28",{"property":"article:tag","content":"motion graphics jobs Dhaka"}],["$","meta","29",{"property":"article:tag","content":"Video Editor portfolio"}],["$","meta","30",{"property":"article:tag","content":"visual storytelling"}],["$","meta","31",{"property":"article:tag","content":"social media video editing"}],["$","meta","32",{"property":"article:tag","content":"YouTube video editing"}],["$","meta","33",{"property":"article:tag","content":"Vyond animation"}],["$","meta","34",{"property":"article:tag","content":"night shift Video Editor jobs"}],["$","meta","35",{"property":"article:tag","content":"Care Guide careers"}],["$","meta","36",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","37",{"name":"twitter:site","content":"@careguidebd"}],["$","meta","38",{"name":"twitter:title","content":"Video Editor Jobs in Dhaka, Bangladesh | Care Guide"}],["$","meta","39",{"name":"twitter:description","content":"Explore video editor careers at Care Guide in Dhaka, Bangladesh. Learn Premiere Pro, After Effects, motion graphics, storytelling and how to apply online."}],["$","meta","40",{"name":"twitter:image","content":"https://careguidebd.com/og/blog/video-editor-jobs-dhaka.png"}],"$L3a","$L3b","$L3c","$L3d","$L3e","$L3f","$L40","$L41"]
+38:null
+42:I[27201,["$3"],"IconMark"]
+3a:["$","meta","41",{"name":"twitter:image:alt","content":"Video Editor Jobs in Dhaka, Bangladesh: Build Your Editing & Motion Graphics Career at Care Guide"}]
+3b:["$","meta","42",{"name":"twitter:image:type","content":"image/png"}]
+3c:["$","meta","43",{"name":"twitter:image:width","content":"1200"}]
+3d:["$","meta","44",{"name":"twitter:image:height","content":"630"}]
+3e:["$","link","45",{"rel":"icon","href":"/favicon.ico","sizes":"any"}]
+3f:["$","link","46",{"rel":"icon","href":"/assets/images/fav-icon/icon.png","type":"image/png","sizes":"56x56"}]
+40:["$","link","47",{"rel":"apple-touch-icon","href":"/assets/images/fav-icon/icon.png"}]
+41:["$","$L42","48",{}]
+44:I[73825,["$3","$d","$e","$f","$10","$11"],"default"]
+43:T9fc,{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://careguidebd.com/blog/video-editor-jobs-dhaka/#webpage","url":"https://careguidebd.com/blog/video-editor-jobs-dhaka/","name":"Video Editor Jobs in Dhaka, Bangladesh | Care Guide","description":"Explore video editor careers at Care Guide in Dhaka, Bangladesh. Learn Premiere Pro, After Effects, motion graphics, storytelling and how to apply online.","isPartOf":{"@id":"https://careguidebd.com/#website"},"mainEntity":{"@id":"https://careguidebd.com/blog/video-editor-jobs-dhaka/#article"},"breadcrumb":{"@id":"https://careguidebd.com/blog/video-editor-jobs-dhaka/#breadcrumb"},"primaryImageOfPage":{"@type":"ImageObject","url":"/media/images.cottagehome.care/3LBytfkCFAWObWRGAKSQO.jpg"},"datePublished":"2026-09-23T18:03:06.387Z","dateModified":"2026-12-04T22:17:54.865Z","inLanguage":"en"},{"@type":"BreadcrumbList","@id":"https://careguidebd.com/blog/video-editor-jobs-dhaka/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://careguidebd.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://careguidebd.com/blog/"},{"@type":"ListItem","position":3,"name":"Video Editor Jobs in Dhaka, Bangladesh: Build Your Editing & Motion Graphics Career at Care Guide","item":"https://careguidebd.com/blog/video-editor-jobs-dhaka/"}]},{"@type":"BlogPosting","@id":"https://careguidebd.com/blog/video-editor-jobs-dhaka/#article","headline":"Video Editor Jobs in Dhaka, Bangladesh: Build Your Editing & Motion Graphics Career at Care Guide","description":"Explore video editor careers at Care Guide in Dhaka, Bangladesh. Learn Premiere Pro, After Effects, motion graphics, storytelling and how to apply online.","image":"/media/images.cottagehome.care/3LBytfkCFAWObWRGAKSQO.jpg","datePublished":"2026-09-23T18:03:06.387Z","dateModified":"2026-12-04T22:17:54.865Z","author":{"@id":"https://careguidebd.com/#organization"},"publisher":{"@id":"https://careguidebd.com/#organization"},"isPartOf":{"@id":"https://careguidebd.com/blog/video-editor-jobs-dhaka/#webpage"},"mainEntityOfPage":{"@id":"https://careguidebd.com/blog/video-editor-jobs-dhaka/#webpage"},"articleSection":"Video Editing","keywords":"Video Editor jobs in Dhaka, video editing jobs Bangladesh, Adobe Premiere Pro jobs, After Effects jobs, motion graphics jobs Dhaka, Video Editor portfolio, visual storytelling, social media video editing, YouTube video editing, Vyond animation, night shift Video Editor jobs, Care Guide careers","wordCount":3116,"inLanguage":"en"}]}39:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$43"}}],["$","div",null,{"className":"breadcumb-area !tw-flex !tw-items-center","children":[["$","$L44",null,{"href":"/assets/images/resource/braitcam.webp"}],["$","div",null,{"className":"tw-container","children":["$","div",null,{"className":"tw-row !tw-flex !tw-items-center","children":[["$","div",null,{"className":"tw-col-lg-12","children":["$","div",null,{"className":"breadcumb-content","children":[["$","div",null,{"className":"as-h1","children":[" ","Blog Details"," "]}],["$","ul",null,{"children":[["$","li",null,{"children":["$","$L12",null,{"href":"/","children":"Home"}]}],["$","li",null,{"children":[" ","Blog Details"," "]}]]}]]}]}],["$","div",null,{"className":"britcam-shape","children":["$","div",null,{"className":"breadcumb-content upp","children":["$","ul",null,{"children":[["$","li",null,{"children":["$","$L12",null,{"href":"/","children":"Home"}]}],["$","li",null,{"children":[" ","Blog Details"," "]}]]}]}]}]]}]}]]}],["$","div",null,{"className":"blog-section style-two details","children":"$L45"}]]
+:HL["/media/images.cottagehome.care/3LBytfkCFAWObWRGAKSQO.jpg","image"]
+46:T20da4,<style data-cg-link-interactions="video-editor-v2">
+/* Link interactions from the supplied Frontend reference, scoped to this article. */
+/* Inline fallback values preserve the resting design without this stylesheet. */
+@media (hover: hover) and (pointer: fine) {
+  #cg-video-editor-blog a[data-cg-link-motion="secondary"]:hover {
+    --cg-ve-hover-background: #FFF7ED;
+    --cg-ve-hover-border-color: #F97316;
+    --cg-ve-hover-color: #C2410C;
+    --cg-ve-hover-transform: translateY(-1px);
+    --cg-ve-hover-box-shadow: 0 5px 12px rgba(249,115,22,0.10);
+  }
+  #cg-video-editor-blog a[data-cg-link-motion="primary"]:hover {
+    --cg-ve-hover-background: #EA580C;
+    --cg-ve-hover-border-color: #EA580C;
+    --cg-ve-hover-transform: translateY(-1px);
+    --cg-ve-hover-box-shadow: 0 7px 16px rgba(234,88,12,0.22);
+  }
+  #cg-video-editor-blog a[data-cg-link-motion="dark"]:hover {
+    --cg-ve-hover-background: #111827;
+    --cg-ve-hover-border-color: #111827;
+    --cg-ve-hover-transform: translateY(-1px);
+    --cg-ve-hover-box-shadow: 0 6px 14px rgba(17,24,39,0.20);
+  }
+  #cg-video-editor-blog a[data-cg-link-motion="text"]:hover {
+    --cg-ve-hover-color: #EA580C;
+    --cg-ve-hover-text-decoration: underline;
+    --cg-ve-hover-text-underline-offset: 3px;
+  }
+  #cg-video-editor-blog a[data-cg-link-motion="outline"]:hover {
+    --cg-ve-hover-background: #FFF7ED;
+    --cg-ve-hover-transform: translateY(-1px);
+    --cg-ve-hover-box-shadow: 0 5px 12px rgba(249,115,22,0.10);
+  }
+  #cg-video-editor-blog a[data-cg-link-motion="career-card"]:hover {
+    --cg-ve-hover-background: #FFF7ED;
+    --cg-ve-hover-border-color: #FDBA74;
+    --cg-ve-hover-border-left-color: #F97316;
+    --cg-ve-hover-color: #C2410C;
+    --cg-ve-hover-transform: translateY(-2px);
+    --cg-ve-hover-box-shadow: 0 6px 14px rgba(249,115,22,0.10);
+  }
+}
+#cg-video-editor-blog a[data-cg-link-motion="secondary"]:focus-visible {
+  --cg-ve-hover-background: #FFF7ED;
+  --cg-ve-hover-border-color: #F97316;
+  --cg-ve-hover-color: #C2410C;
+  --cg-ve-hover-transform: translateY(-1px);
+  --cg-ve-hover-box-shadow: 0 5px 12px rgba(249,115,22,0.10);
+}
+#cg-video-editor-blog a[data-cg-link-motion="primary"]:focus-visible {
+  --cg-ve-hover-background: #EA580C;
+  --cg-ve-hover-border-color: #EA580C;
+  --cg-ve-hover-transform: translateY(-1px);
+  --cg-ve-hover-box-shadow: 0 7px 16px rgba(234,88,12,0.22);
+}
+#cg-video-editor-blog a[data-cg-link-motion="dark"]:focus-visible {
+  --cg-ve-hover-background: #111827;
+  --cg-ve-hover-border-color: #111827;
+  --cg-ve-hover-transform: translateY(-1px);
+  --cg-ve-hover-box-shadow: 0 6px 14px rgba(17,24,39,0.20);
+}
+#cg-video-editor-blog a[data-cg-link-motion="text"]:focus-visible {
+  --cg-ve-hover-color: #EA580C;
+  --cg-ve-hover-text-decoration: underline;
+  --cg-ve-hover-text-underline-offset: 3px;
+}
+#cg-video-editor-blog a[data-cg-link-motion="outline"]:focus-visible {
+  --cg-ve-hover-background: #FFF7ED;
+  --cg-ve-hover-transform: translateY(-1px);
+  --cg-ve-hover-box-shadow: 0 5px 12px rgba(249,115,22,0.10);
+}
+#cg-video-editor-blog a[data-cg-link-motion="career-card"]:focus-visible {
+  --cg-ve-hover-background: #FFF7ED;
+  --cg-ve-hover-border-color: #FDBA74;
+  --cg-ve-hover-border-left-color: #F97316;
+  --cg-ve-hover-color: #C2410C;
+  --cg-ve-hover-transform: translateY(-2px);
+  --cg-ve-hover-box-shadow: 0 6px 14px rgba(249,115,22,0.10);
+}
+#cg-video-editor-blog a[data-cg-link-motion]:focus-visible {
+  outline: 2px solid #F97316;
+  outline-offset: 4px;
+}
+@media (prefers-reduced-motion: reduce) {
+  #cg-video-editor-blog a[data-cg-link-motion] {
+    --cg-ve-hover-transform: translateY(0) !important;
+    transition: none !important;
+  }
+}
+</style>
+<div id="cg-video-editor-blog" style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;width:100%;max-width:100%;box-sizing:border-box;overflow-wrap:break-word;">
+<div style="margin:0 0 18px;">
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Video Editing is where raw footage becomes a clear, engaging visual story.</p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">At Care Guide, the Video Editor role focuses on editing professional video content for social media, YouTube and promotional campaigns using tools such as Adobe Premiere Pro and After Effects.</p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">The role also includes motion graphics, audio syncing, animation-based explainer content, collaboration with creative and marketing teams, and maintaining organized video projects.</p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">This is more than cutting clips together. A strong Video Editor should understand timing, storytelling, visual flow, brand consistency and how content needs to change for different platforms.</p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">This guide explains the skills Care Guide looks for, what a strong portfolio should demonstrate and how to decide whether your Video Editing ability fits the role.</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+<a data-cg-link-motion="secondary" href="#self-assessment" onclick="var t=document.getElementById('self-assessment');if(t){t.scrollIntoView({behavior:'smooth',block:'start'});return false;}" style="font-family:Inter,Arial,Helvetica,sans-serif;display:inline-flex;align-items:center;justify-content:center;background:var(--cg-ve-hover-background,#FFFFFF);color:var(--cg-ve-hover-color,#374151) !important;text-decoration:none !important;font-weight:600;font-size:15px;line-height:1.2;padding:12px 20px;border:1px solid #D1D5DB;border-radius:8px;box-shadow:var(--cg-ve-hover-box-shadow,0 2px 6px rgba(0,0,0,0.06));transition:all .2s ease;cursor:pointer;box-sizing:border-box;max-width:100%;text-align:center;border-color:var(--cg-ve-hover-border-color,#D1D5DB);transform:var(--cg-ve-hover-transform,translateY(0));">
+                        See If This Video Editor Role Fits You ↓
+                    </a>
+<a data-cg-link-motion="primary" href="https://interview.careguidebd.com/" rel="noopener noreferrer" style="font-family:Inter,Arial,Helvetica,sans-serif;display:inline-flex;align-items:center;justify-content:center;background:var(--cg-ve-hover-background,#F97316) !important;color:#FFFFFF !important;text-decoration:none !important;font-weight:700;font-size:16px;line-height:1.2;padding:13px 22px;border-radius:8px;border:1px solid #F97316;box-shadow:var(--cg-ve-hover-box-shadow,0 4px 10px rgba(0,0,0,0.08));transition:all .2s ease;cursor:pointer;box-sizing:border-box;max-width:100%;text-align:center;border-color:var(--cg-ve-hover-border-color,#F97316);transform:var(--cg-ve-hover-transform,translateY(0));" target="_blank">
+                        Apply for Video Editor
+                    </a>
+</div>
+<div id="article-content" style="margin:0;padding:0;">
+
+<div style="background:#FFF7ED !important;border-left:4px solid #F97316;padding:22px 24px;border-radius:0 10px 10px 0;margin:24px 0 30px;box-shadow:0 2px 8px rgba(0,0,0,0.04);">
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">Is Care Guide Hiring a Video Editor in Dhaka?</h2>
+
+<div style="margin:0;">
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Care Guide has a Video Editor opportunity in Dhaka, Bangladesh focused on professional video editing, social media content, YouTube videos, promotional campaigns, motion graphics and animation-based content.</p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">The role requires strong Adobe Premiere Pro and After Effects skills, visual storytelling, attention to detail and practical video-editing experience.</p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Candidates should review the experience and eligibility requirements and make sure their portfolio demonstrates the level of editing required before applying.</p>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+<a data-cg-link-motion="dark" href="https://interview.careguidebd.com/" rel="noopener noreferrer" style="font-family:Inter,Arial,Helvetica,sans-serif;display:inline-flex;align-items:center;justify-content:center;background:var(--cg-ve-hover-background,#1F2937) !important;color:#FFFFFF !important;text-decoration:none !important;font-weight:600;font-size:15px;line-height:1.2;padding:12px 20px;border-radius:7px;border:1px solid #1F2937;transition:all .2s ease;cursor:pointer;box-sizing:border-box;max-width:100%;text-align:center;border-color:var(--cg-ve-hover-border-color,#1F2937);transform:var(--cg-ve-hover-transform,translateY(0));box-shadow:var(--cg-ve-hover-box-shadow,none);" target="_blank">
+                        Apply for Video Editor
+                    </a>
+<a data-cg-link-motion="text" href="https://careguidebd.com/career/video-editor-night-shift/" style="font-family:Inter,Arial,Helvetica,sans-serif;color:var(--cg-ve-hover-color,#F97316) !important;text-decoration:var(--cg-ve-hover-text-decoration,none) !important;font-weight:600;transition:all .2s ease;cursor:pointer;box-sizing:border-box;max-width:100%;text-align:center;text-underline-offset:var(--cg-ve-hover-text-underline-offset,3px);">View Video Editor Job Details</a>
+</div>
+</div>
+
+<div>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">What Is Professional Video Editing?</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Professional Video Editing is the process of turning raw footage, audio, graphics and other media into a finished video designed for a specific audience or goal.</p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">The work can involve:</p>
+
+<ul style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px 12px;margin:8px 0 20px;padding-left:0;list-style:none;color:#4B5563 !important;font-size:16px;line-height:1.55;">
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">selecting footage</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">arranging clips</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">trimming</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">timing</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">pacing</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">audio synchronization</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">transitions</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">motion graphics</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">animation</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">visual consistency</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">revisions</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">exports</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">platform adaptation</li>
+</ul>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">The best editing decisions support the story rather than drawing unnecessary attention to the editing itself.</p>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">Who May Be a Good Fit for Video Editing?</h2>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:12px;margin:18px 0 22px;">
+
+<div style="background:#FFFFFF;border:1px solid #E5E7EB;border-radius:9px;padding:16px 17px;box-shadow:0 2px 6px rgba(0,0,0,0.04);min-width:0;box-sizing:border-box;">
+
+<h3 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.4;font-weight:700;color:#1F2937 !important;margin:0 0 6px;">Premiere Pro Editors</h3>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:14px;line-height:1.55;color:#4B5563 !important;margin:0;">Candidates who can confidently edit and organize professional video projects in Adobe Premiere Pro.</p>
+</div>
+
+<div style="background:#FFFFFF;border:1px solid #E5E7EB;border-radius:9px;padding:16px 17px;box-shadow:0 2px 6px rgba(0,0,0,0.04);min-width:0;box-sizing:border-box;">
+
+<h3 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.4;font-weight:700;color:#1F2937 !important;margin:0 0 6px;">After Effects &amp; Motion Graphics Editors</h3>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:14px;line-height:1.55;color:#4B5563 !important;margin:0;">Candidates comfortable adding motion graphics, animation and visual enhancements.</p>
+</div>
+
+<div style="background:#FFFFFF;border:1px solid #E5E7EB;border-radius:9px;padding:16px 17px;box-shadow:0 2px 6px rgba(0,0,0,0.04);min-width:0;box-sizing:border-box;">
+
+<h3 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.4;font-weight:700;color:#1F2937 !important;margin:0 0 6px;">Visual Storytellers</h3>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:14px;line-height:1.55;color:#4B5563 !important;margin:0;">Editors who understand pacing, timing, structure and how to communicate ideas through video.</p>
+</div>
+
+<div style="background:#FFFFFF;border:1px solid #E5E7EB;border-radius:9px;padding:16px 17px;box-shadow:0 2px 6px rgba(0,0,0,0.04);min-width:0;box-sizing:border-box;">
+
+<h3 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.4;font-weight:700;color:#1F2937 !important;margin:0 0 6px;">Portfolio-Driven Creative Candidates</h3>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:14px;line-height:1.55;color:#4B5563 !important;margin:0;">Candidates whose practical editing portfolio clearly shows what they can produce.</p>
+</div>
+</div>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">What Does a Video Editor Actually Do?</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">A Video Editor takes raw footage and turns it into a finished piece of content.</p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Typical work can include:</p>
+
+<ul style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px 12px;margin:8px 0 20px;padding-left:0;list-style:none;color:#4B5563 !important;font-size:16px;line-height:1.55;">
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">reviewing footage</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">selecting usable clips</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">arranging a sequence</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">trimming scenes</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">syncing audio</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">adding transitions</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">adding motion graphics</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">incorporating animation</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">following brand guidelines</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">adapting videos for platforms</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">exporting final versions</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">organizing project files</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">maintaining backups</li>
+</ul>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">The Care Guide role includes many of these responsibilities.</p>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">What Is the Difference Between a Video Editor and a Motion Graphics Designer?</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;"><strong style="font-weight:700;">Video Editors primarily shape footage into finished stories or content, while Motion Graphics Designers focus more heavily on animated visual elements.</strong></p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">The disciplines overlap.</p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">A Video Editor may add:</p>
+
+<ul style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px 12px;margin:8px 0 20px;padding-left:0;list-style:none;color:#4B5563 !important;font-size:16px;line-height:1.55;">
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">animated text</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">transitions</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">graphical elements</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">explainer animation</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">moving visual assets</li>
+</ul>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">The Care Guide role includes basic motion-graphics knowledge alongside video editing.</p>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">What Is the Difference Between a Video Editor and a Cinematographer?</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;"><strong style="font-weight:700;">A Cinematographer primarily works on capturing visual footage, while a Video Editor primarily works on shaping footage during post-production.</strong></p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">One person can have both skill sets, but they are different professional disciplines.</p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">This Care Guide vacancy is primarily a Video Editing / post-production role. Do not add camera-operation requirements unless the official role changes.</p>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">What Would You Actually Work On at Care Guide?</h2>
+
+<h3 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:18px;line-height:1.4;font-weight:700;color:#1F2937 !important;margin:18px 0 8px;">Editing Raw Footage</h3>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Turn unedited footage into polished, professional video content.</p>
+
+<h3 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:18px;line-height:1.4;font-weight:700;color:#1F2937 !important;margin:18px 0 8px;">Social Media Content</h3>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Create engaging videos suitable for social platforms.</p>
+
+<h3 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:18px;line-height:1.4;font-weight:700;color:#1F2937 !important;margin:18px 0 8px;">YouTube Content</h3>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Edit video content intended for YouTube audiences.</p>
+
+<h3 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:18px;line-height:1.4;font-weight:700;color:#1F2937 !important;margin:18px 0 8px;">Promotional Campaigns</h3>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Create professional videos supporting marketing and promotional campaigns.</p>
+
+<h3 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:18px;line-height:1.4;font-weight:700;color:#1F2937 !important;margin:18px 0 8px;">Animation-Based Explainers</h3>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Use Vyond or similar platforms where appropriate to develop explainer-style animation content.</p>
+
+<h3 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:18px;line-height:1.4;font-weight:700;color:#1F2937 !important;margin:18px 0 8px;">Creative Collaboration</h3>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Work with creative, branding and marketing teams.</p>
+
+<h3 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:18px;line-height:1.4;font-weight:700;color:#1F2937 !important;margin:18px 0 8px;">Platform Requirements</h3>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Ensure video outputs meet the needs of the platform where they will be published.</p>
+
+<h3 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:18px;line-height:1.4;font-weight:700;color:#1F2937 !important;margin:18px 0 8px;">Brand Guidelines</h3>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Maintain consistency with relevant visual and brand requirements.</p>
+
+<h3 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:18px;line-height:1.4;font-weight:700;color:#1F2937 !important;margin:18px 0 8px;">Project Organization</h3>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Maintain version control and backups for Video Editing projects.</p>
+
+<div style="background:#1F2937 !important;padding:28px 24px;border-radius:12px;margin:30px 0;text-align:center;box-shadow:0 8px 18px rgba(0,0,0,0.12);">
+
+<h3 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.2vw,28px);line-height:1.3;font-weight:700;color:#FFFFFF !important;margin:0 0 12px;text-align:center;text-shadow:0 1px 2px rgba(0,0,0,0.18);">Already Editing Professional Video Content?</h3>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#FFFFFF !important;margin:0 auto 18px;max-width:650px;text-align:center;text-shadow:0 1px 1px rgba(0,0,0,0.12);">If you can turn raw footage into polished content, work confidently in Premiere Pro and After Effects, and demonstrate strong visual storytelling through your portfolio, continue through this guide and compare your skills with Care Guide's requirements.</p>
+<a data-cg-link-motion="primary" href="https://interview.careguidebd.com/" rel="noopener noreferrer" style="font-family:Inter,Arial,Helvetica,sans-serif;display:inline-flex;align-items:center;justify-content:center;background:var(--cg-ve-hover-background,#F97316) !important;color:#FFFFFF !important;text-decoration:none !important;font-weight:700;font-size:16px;line-height:1.2;padding:13px 22px;border-radius:8px;border:1px solid #F97316;box-shadow:var(--cg-ve-hover-box-shadow,0 4px 10px rgba(0,0,0,0.08));transition:all .2s ease;cursor:pointer;box-sizing:border-box;max-width:100%;text-align:center;border-color:var(--cg-ve-hover-border-color,#F97316);transform:var(--cg-ve-hover-transform,translateY(0));" target="_blank">
+                        Apply for Video Editor
+                    </a>
+</div>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">How Important Is Adobe Premiere Pro for This Role?</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;"><strong style="font-weight:700;">Adobe Premiere Pro proficiency is a core requirement for Care Guide's Video Editor role.</strong></p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Candidates should be comfortable with practical editing tasks such as:</p>
+
+<ul style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px 12px;margin:8px 0 20px;padding-left:0;list-style:none;color:#4B5563 !important;font-size:16px;line-height:1.55;">
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">organizing footage</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">editing timelines</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">cutting clips</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">arranging sequences</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">working with audio</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">managing project files</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">preparing final video outputs</li>
+</ul>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">Does Care Guide Require After Effects?</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;"><strong style="font-weight:700;">Yes. Adobe After Effects proficiency is part of the Video Editor requirements.</strong></p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">After Effects can support work involving:</p>
+
+<ul style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px 12px;margin:8px 0 20px;padding-left:0;list-style:none;color:#4B5563 !important;font-size:16px;line-height:1.55;">
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">motion graphics</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">text animation</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">visual enhancements</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">animated assets</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">transitions</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">explainer elements</li>
+</ul>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Candidates should demonstrate actual work where possible.</p>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">Do Video Editors Need Motion Graphics Skills?</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;"><strong style="font-weight:700;">The Care Guide role requires a basic understanding of motion graphics.</strong></p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Motion graphics can make video content clearer and more engaging when used appropriately. Examples can include:</p>
+
+<ul style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px 12px;margin:8px 0 20px;padding-left:0;list-style:none;color:#4B5563 !important;font-size:16px;line-height:1.55;">
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">animated text</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">graphical transitions</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">lower-level visual movement</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">explainer elements</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">visual emphasis</li>
+</ul>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">What Does Visual Storytelling Mean in Video Editing?</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Visual storytelling means arranging images, motion and audio in a way that helps an audience understand or feel the intended message.</p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">A strong editor thinks about:</p>
+
+<ul style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px 12px;margin:8px 0 20px;padding-left:0;list-style:none;color:#4B5563 !important;font-size:16px;line-height:1.55;">
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">what the viewer needs to understand</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">which footage matters</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">what order works best</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">when a cut should happen</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">when a moment needs more time</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">how visuals and audio work together</li>
+</ul>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">The role specifically requires strong visual storytelling ability.</p>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">Why Does Pacing Matter in Video Editing?</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Pacing controls how quickly or slowly a video moves.</p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Poor pacing can make content feel:</p>
+
+<ul style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px 12px;margin:8px 0 20px;padding-left:0;list-style:none;color:#4B5563 !important;font-size:16px;line-height:1.55;">
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">confusing</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">rushed</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">repetitive</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">slow</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">disconnected</li>
+</ul>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Good pacing should fit the type of video and intended audience. Pacing is a broader professional Video Editing concept.</p>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">Why Is Audio Syncing Important?</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;"><strong style="font-weight:700;">Basic audio-syncing knowledge is part of the Care Guide Video Editor requirements.</strong></p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Editors may need to ensure spoken audio, footage, music or other sound elements align correctly with the video timeline.</p>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">Does Care Guide Look for Vyond Experience?</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;"><strong style="font-weight:700;">Vyond experience is listed as a preferred qualification for the Video Editor role.</strong></p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">The role includes using Vyond or similar platforms to create animation-based explainer videos. Candidates who have animation experience should include relevant examples in their portfolio.</p>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">Do CapCut or Final Cut Pro Skills Help?</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;"><strong style="font-weight:700;">Yes. Working knowledge of other Video Editing software such as CapCut or Final Cut Pro is mentioned in the Care Guide role.</strong></p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Premiere Pro and After Effects remain the main explicitly required tools.</p>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">What Skills Matter for Social Media Video Editing?</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">The Care Guide role includes creating content for social media.</p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Editors should understand that social platforms may have different:</p>
+
+<ul style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px 12px;margin:8px 0 20px;padding-left:0;list-style:none;color:#4B5563 !important;font-size:16px;line-height:1.55;">
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">audience behavior</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">video lengths</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">formats</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">aspect ratios</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">pacing expectations</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">platform specifications</li>
+</ul>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">Does the Role Include YouTube Video Editing?</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;"><strong style="font-weight:700;">Yes. Creating engaging YouTube content is included in the role responsibilities.</strong></p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Candidates with relevant YouTube editing work should include strong examples in their portfolio.</p>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">What Is Promotional Video Editing?</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Promotional content is designed to communicate a product, service, organization or campaign message.</p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">The role includes editing promotional campaign videos. A strong editor should understand the message and audience before making creative decisions.</p>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">What Is an Explainer Video?</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">An explainer video helps communicate an idea, process, service or concept clearly through visual content.</p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">The Care Guide role includes animation-based explainer work using Vyond or similar platforms.</p>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">Why Do Video Editors Need to Understand Platform Requirements?</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">A video may need to be prepared differently depending on where it will be published.</p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">The Care Guide role specifically requires meeting platform-specific video requirements. Candidates should be comfortable adapting their outputs according to project instructions.</p>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">Why Do Brand Guidelines Matter in Video Editing?</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Brand guidelines help keep creative work consistent.</p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">A Video Editor may need to follow rules involving:</p>
+
+<ul style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px 12px;margin:8px 0 20px;padding-left:0;list-style:none;color:#4B5563 !important;font-size:16px;line-height:1.55;">
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">logos</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">typography</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">graphic style</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">tone</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">visual presentation</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">approved assets</li>
+</ul>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">The Care Guide role specifically requires following brand guidelines.</p>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">Who Does a Video Editor Work With?</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">The role involves working with:</p>
+
+<ul style="margin:0 0 20px;padding-left:24px;color:#4B5563 !important;font-size:16px;line-height:1.65;list-style-type:disc;">
+
+<li style="margin-bottom:7px;">creative teams</li>
+
+<li style="margin-bottom:7px;">branding teams</li>
+
+<li style="margin-bottom:7px;">marketing teams</li>
+</ul>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">A strong editor should be able to:</p>
+
+<ul style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px 12px;margin:8px 0 20px;padding-left:0;list-style:none;color:#4B5563 !important;font-size:16px;line-height:1.55;">
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">receive a brief</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">ask useful questions</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">take feedback</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">make revisions</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">communicate professionally</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">deliver files clearly</li>
+</ul>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">Why Does Project Organization Matter?</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Video projects can include:</p>
+
+<ul style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px 12px;margin:8px 0 20px;padding-left:0;list-style:none;color:#4B5563 !important;font-size:16px;line-height:1.55;">
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">raw footage</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">audio</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">graphics</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">animation assets</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">project files</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">exports</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">revisions</li>
+</ul>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Poor organization can make revisions slower and increase the risk of losing work. The role includes maintaining version control and backups of projects.</p>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">Is English Required for the Video Editor Role?</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;"><strong style="font-weight:700;">The public vacancy lists fluent English among its candidate requirements.</strong></p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">English can be useful for:</p>
+
+<ul style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px 12px;margin:8px 0 20px;padding-left:0;list-style:none;color:#4B5563 !important;font-size:16px;line-height:1.55;">
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">understanding briefs</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">communicating with teams</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">reviewing instructions</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">working with English-language content</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">understanding software/documentation</li>
+</ul>
+
+<div style="background:#F9FAFB !important;border:1px solid #E5E7EB;padding:16px 18px;border-radius:8px;margin:18px 0;">
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">What Education Does Care Guide Require?</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;"><strong style="font-weight:700;">The public Video Editor vacancy lists HSC/A-Level as the education requirement.</strong></p>
+</div>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">How Much Video Editing Experience Does Care Guide Require?</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;"><strong style="font-weight:700;">The public role lists 2–3 years of Video Editing industry experience.</strong></p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Relevant experience in Media, Video Production, Digital Marketing or an Animation Studio is preferred.</p>
+
+<div style="background:#F9FAFB !important;border:1px solid #E5E7EB;padding:16px 18px;border-radius:8px;margin:18px 0;">
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">Can Fresh Graduates Apply for the Video Editor Role?</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">The vacancy says BOTH "Fresh graduates welcome" and "2 to 3 years in the video editing industry". Before applying, candidates should verify the intended policy. If strong fresh graduates are eligible, a substantial, professional-quality Video Editing portfolio will be critical to demonstrate capability.</p>
+</div>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">What Should a Video Editor Portfolio Include?</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">A Video Editor portfolio should make your actual editing ability easy to judge.</p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Show your strongest work rather than every project you have ever edited.</p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">A strong portfolio may demonstrate:</p>
+
+<ol style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:10px 12px;margin:12px 0 22px;padding-left:0;list-style:none;">
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:13px 14px;color:#374151 !important;line-height:1.55;min-width:0;box-sizing:border-box;"><strong style="font-weight:700;">Editing Quality:</strong> Clean cuts, transitions and structure.</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:13px 14px;color:#374151 !important;line-height:1.55;min-width:0;box-sizing:border-box;"><strong style="font-weight:700;">Storytelling:</strong> Ability to shape footage into a coherent message.</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:13px 14px;color:#374151 !important;line-height:1.55;min-width:0;box-sizing:border-box;"><strong style="font-weight:700;">Pacing:</strong> Good timing appropriate to the content.</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:13px 14px;color:#374151 !important;line-height:1.55;min-width:0;box-sizing:border-box;"><strong style="font-weight:700;">Motion Graphics:</strong> Relevant After Effects or animation work.</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:13px 14px;color:#374151 !important;line-height:1.55;min-width:0;box-sizing:border-box;"><strong style="font-weight:700;">Audio:</strong> Clean synchronization and thoughtful use of sound.</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:13px 14px;color:#374151 !important;line-height:1.55;min-width:0;box-sizing:border-box;"><strong style="font-weight:700;">Social Content:</strong> Relevant social or promotional work where applicable.</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:13px 14px;color:#374151 !important;line-height:1.55;min-width:0;box-sizing:border-box;"><strong style="font-weight:700;">YouTube Content:</strong> Longer-form or platform-specific editing where relevant.</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:13px 14px;color:#374151 !important;line-height:1.55;min-width:0;box-sizing:border-box;"><strong style="font-weight:700;">Explainer / Animation:</strong> Vyond or similar work if available.</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:13px 14px;color:#374151 !important;line-height:1.55;min-width:0;box-sizing:border-box;"><strong style="font-weight:700;">Your Contribution:</strong> Clearly explain what YOU personally edited. Do not take credit for work completed by another person.</li>
+</ol>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">Should a Video Editor Have a Showreel?</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">A concise showreel can help an employer quickly review a candidate's visual and technical range.</p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">If you use a showreel:</p>
+
+<ul style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px 12px;margin:8px 0 20px;padding-left:0;list-style:none;color:#4B5563 !important;font-size:16px;line-height:1.55;">
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">lead with strong work</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">keep quality consistent</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">avoid filler</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">identify your contribution</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">make the link easy to access</li>
+</ul>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">What Video Projects Can Demonstrate Your Skills?</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">EXAMPLE PORTFOLIO CONTENT — NOT OFFICIAL CARE GUIDE TEST ASSIGNMENTS.</p>
+
+<ul style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px 12px;margin:8px 0 20px;padding-left:0;list-style:none;color:#4B5563 !important;font-size:16px;line-height:1.55;">
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">social media promotional edit</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">YouTube edit</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">explainer video</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">motion-graphics sequence</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">talking-head edit</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">brand campaign video</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">animation-based explainer</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">short promotional video</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">before/after editing example</li>
+</ul>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">What Is the Care Guide Video Editor Work Schedule?</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;"><strong style="font-weight:700;">The Video Editor vacancy is a night shift, 7:00 PM – 4:00 AM (Bangladesh time), Monday through Friday.</strong></p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Before applying, candidates should consider:</p>
+
+<ul style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px 12px;margin:8px 0 20px;padding-left:0;list-style:none;color:#4B5563 !important;font-size:16px;line-height:1.55;">
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">sleep routine</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">transportation</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">creative concentration</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">personal responsibilities</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">ability to maintain consistent editing quality at night</li>
+</ul>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">Who Should Probably Not Apply for This Video Editor Role?</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">This opportunity may not be appropriate if:</p>
+
+<ul style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px 12px;margin:8px 0 20px;padding-left:0;list-style:none;color:#4B5563 !important;font-size:16px;line-height:1.55;">
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">you cannot confidently use Premiere Pro</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">you have no practical After Effects experience</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">you cannot show real Video Editing work</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">you do not understand visual storytelling</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">you have weak attention to detail</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">you are unwilling to collaborate or take feedback</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">you cannot maintain organized project files</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">you cannot work the required night shift</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">you are looking only for remote work</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">you list software you cannot actually use</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">you are applying without reviewing the requirements</li>
+</ul>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">What Skills Can You Strengthen in Video Editing?</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Professional Video Editing work can deepen experience in:</p>
+
+<ul style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px 12px;margin:8px 0 20px;padding-left:0;list-style:none;color:#4B5563 !important;font-size:16px;line-height:1.55;">
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">Premiere Pro</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">After Effects</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">motion graphics</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">animation</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">visual storytelling</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">audio syncing</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">project organization</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">platform-specific editing</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">brand consistency</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">creative collaboration</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">social media video</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">YouTube video</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">promotional content</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">explainer videos</li>
+</ul>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">What Should You Put on a Video Editor CV?</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Make your practical creative experience easy to review.</p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Include relevant:</p>
+
+<ul style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px 12px;margin:8px 0 20px;padding-left:0;list-style:none;color:#4B5563 !important;font-size:16px;line-height:1.55;">
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">Video Editing experience</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">Premiere Pro</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">After Effects</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">motion graphics</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">animation</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">Vyond if relevant</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">CapCut if relevant</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">Final Cut Pro if relevant</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">social-media work</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">YouTube work</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">promotional campaigns</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">explainer videos</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">media/video-production experience</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">digital-marketing creative work</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">portfolio link</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">showreel link if available</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">education</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">employment history</li>
+</ul>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">How to Prepare for a Video Editor Interview</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Prepare to discuss creative decisions, not simply software names.</p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Review your own portfolio carefully. Be ready to explain:</p>
+
+<ul style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px 12px;margin:8px 0 20px;padding-left:0;list-style:none;color:#4B5563 !important;font-size:16px;line-height:1.55;">
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">what you edited</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">what the objective was</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">what software you used</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">what problems you solved</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">why you made certain cuts</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">how you handled feedback</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">how you organized files</li>
+
+<li style="margin:0;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:12px 14px;color:#374151 !important;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,0.03);min-width:0;box-sizing:border-box;">how you met deadlines</li>
+</ul>
+
+<div style="background:#EFF6FF !important;border:1px solid #DBEAFE;padding:18px 20px;border-radius:10px;margin:22px 0;">
+
+<h3 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:18px;line-height:1.4;font-weight:700;color:#1F2937 !important;margin:18px 0 8px;">Example Questions Worth Preparing For</h3>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;"><strong style="font-weight:700;">EXAMPLE PREPARATION QUESTIONS — NOT GUARANTEED CARE GUIDE INTERVIEW QUESTIONS.</strong></p>
+
+<ul style="margin:0 0 20px;padding-left:24px;color:#4B5563 !important;font-size:16px;line-height:1.65;list-style-type:disc;">
+
+<li style="margin-bottom:7px;">Tell us about your Video Editing experience.</li>
+
+<li style="margin-bottom:7px;">Which editing software do you use most confidently?</li>
+
+<li style="margin-bottom:7px;">How do you organize a large Video Editing project?</li>
+
+<li style="margin-bottom:7px;">How do you approach raw footage?</li>
+
+<li style="margin-bottom:7px;">How do you decide where to make a cut?</li>
+
+<li style="margin-bottom:7px;">What makes a video feel well-paced?</li>
+
+<li style="margin-bottom:7px;">How have you used After Effects?</li>
+
+<li style="margin-bottom:7px;">Tell us about your motion-graphics experience.</li>
+
+<li style="margin-bottom:7px;">Have you created explainer videos?</li>
+
+<li style="margin-bottom:7px;">Have you used Vyond?</li>
+
+<li style="margin-bottom:7px;">How do you handle feedback and revisions?</li>
+
+<li style="margin-bottom:7px;">How do you maintain brand consistency?</li>
+
+<li style="margin-bottom:7px;">How do you adapt videos for different platforms?</li>
+
+<li style="margin-bottom:7px;">How do you keep project files and backups organized?</li>
+
+<li style="margin-bottom:7px;">Which project in your portfolio best represents your work?</li>
+
+<li style="margin-bottom:7px;">Can you reliably work the required night shift?</li>
+</ul>
+</div>
+</div>
+
+<div id="self-assessment" onchange="var a=this.querySelectorAll('input[data-cg-required=&quot;1&quot;]'),c=0;for(var i=0;i&lt;a.length;i++){if(a[i].checked)c++;}var r=this.querySelector('[data-cg-result=&quot;1&quot;]');if(!r)return;if(c===a.length&amp;&amp;a.length&gt;0){r.style.background='#ECFDF5';r.style.borderColor='#A7F3D0';r.style.setProperty('color','#065F46','important');r.textContent=&quot;If your Video Editing skills align with the requirements and your portfolio demonstrates strong, professional creative work, you may be a relevant candidate for Care Guide's Video Editor opportunity.&quot;;}else if(c&gt;0){r.style.background='#FFF7ED';r.style.borderColor='#FED7AA';r.style.setProperty('color','#9A3412','important');r.textContent=c+' of '+a.length+' core requirements selected. ' + &quot;If a core requirement is unchecked, consider developing that technical skill before applying or explore another Care Guide career path.&quot;;}else{r.style.background='#F9FAFB';r.style.borderColor='#E5E7EB';r.style.setProperty('color','#4B5563','important');r.textContent='Select the core requirements above to check your fit.';}" style="border:1px solid #E5E7EB;border-radius:12px;overflow:hidden;margin:34px 0;background:#FFFFFF;box-shadow:0 4px 12px rgba(0,0,0,0.06);scroll-margin-top:90px;">
+
+<div style="background:#1F2937 !important;padding:20px 24px;">
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.2vw,28px);line-height:1.25;font-weight:700;color:#FFFFFF !important;margin:0;">Should You Apply? Check Your Video Editing Skills</h2>
+</div>
+
+<div style="padding:22px 24px 24px;">
+
+<div aria-label="Video Editing self-assessment" role="group">
+
+<div>
+
+<h3 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:18px;line-height:1.4;font-weight:700;color:#1F2937 !important;margin:18px 0 8px;" class="as-h4">CORE FIT:</h3>
+</div>
+
+<label onmouseout="this.style.background='transparent';" onmouseover="this.style.background='#FFF7ED';" style="display:flex;align-items:flex-start;gap:12px;padding:10px 8px;border-bottom:1px solid #F3F4F6;cursor:pointer;transition:background-color .18s ease;">
+<input autocomplete="off" data-cg-required="1" style="width:18px;height:18px;margin:3px 0 0;flex:0 0 auto;accent-color:#F97316;cursor:pointer;" type="checkbox"/>
+<span style="color:#374151 !important;font-size:16px;line-height:1.55;flex:1;min-width:0;">I can confidently edit professional video in Adobe Premiere Pro.</span>
+</label>
+
+<label onmouseout="this.style.background='transparent';" onmouseover="this.style.background='#FFF7ED';" style="display:flex;align-items:flex-start;gap:12px;padding:10px 8px;border-bottom:1px solid #F3F4F6;cursor:pointer;transition:background-color .18s ease;">
+<input autocomplete="off" data-cg-required="1" style="width:18px;height:18px;margin:3px 0 0;flex:0 0 auto;accent-color:#F97316;cursor:pointer;" type="checkbox"/>
+<span style="color:#374151 !important;font-size:16px;line-height:1.55;flex:1;min-width:0;">I have practical Adobe After Effects experience.</span>
+</label>
+
+<label onmouseout="this.style.background='transparent';" onmouseover="this.style.background='#FFF7ED';" style="display:flex;align-items:flex-start;gap:12px;padding:10px 8px;border-bottom:1px solid #F3F4F6;cursor:pointer;transition:background-color .18s ease;">
+<input autocomplete="off" data-cg-required="1" style="width:18px;height:18px;margin:3px 0 0;flex:0 0 auto;accent-color:#F97316;cursor:pointer;" type="checkbox"/>
+<span style="color:#374151 !important;font-size:16px;line-height:1.55;flex:1;min-width:0;">I understand basic motion graphics.</span>
+</label>
+
+<label onmouseout="this.style.background='transparent';" onmouseover="this.style.background='#FFF7ED';" style="display:flex;align-items:flex-start;gap:12px;padding:10px 8px;border-bottom:1px solid #F3F4F6;cursor:pointer;transition:background-color .18s ease;">
+<input autocomplete="off" data-cg-required="1" style="width:18px;height:18px;margin:3px 0 0;flex:0 0 auto;accent-color:#F97316;cursor:pointer;" type="checkbox"/>
+<span style="color:#374151 !important;font-size:16px;line-height:1.55;flex:1;min-width:0;">I understand visual storytelling.</span>
+</label>
+
+<label onmouseout="this.style.background='transparent';" onmouseover="this.style.background='#FFF7ED';" style="display:flex;align-items:flex-start;gap:12px;padding:10px 8px;border-bottom:1px solid #F3F4F6;cursor:pointer;transition:background-color .18s ease;">
+<input autocomplete="off" data-cg-required="1" style="width:18px;height:18px;margin:3px 0 0;flex:0 0 auto;accent-color:#F97316;cursor:pointer;" type="checkbox"/>
+<span style="color:#374151 !important;font-size:16px;line-height:1.55;flex:1;min-width:0;">I understand timing and pacing.</span>
+</label>
+
+<label onmouseout="this.style.background='transparent';" onmouseover="this.style.background='#FFF7ED';" style="display:flex;align-items:flex-start;gap:12px;padding:10px 8px;border-bottom:1px solid #F3F4F6;cursor:pointer;transition:background-color .18s ease;">
+<input autocomplete="off" data-cg-required="1" style="width:18px;height:18px;margin:3px 0 0;flex:0 0 auto;accent-color:#F97316;cursor:pointer;" type="checkbox"/>
+<span style="color:#374151 !important;font-size:16px;line-height:1.55;flex:1;min-width:0;">I understand audio syncing.</span>
+</label>
+
+<label onmouseout="this.style.background='transparent';" onmouseover="this.style.background='#FFF7ED';" style="display:flex;align-items:flex-start;gap:12px;padding:10px 8px;border-bottom:1px solid #F3F4F6;cursor:pointer;transition:background-color .18s ease;">
+<input autocomplete="off" data-cg-required="1" style="width:18px;height:18px;margin:3px 0 0;flex:0 0 auto;accent-color:#F97316;cursor:pointer;" type="checkbox"/>
+<span style="color:#374151 !important;font-size:16px;line-height:1.55;flex:1;min-width:0;">I can turn raw footage into a polished final video.</span>
+</label>
+
+<label onmouseout="this.style.background='transparent';" onmouseover="this.style.background='#FFF7ED';" style="display:flex;align-items:flex-start;gap:12px;padding:10px 8px;border-bottom:1px solid #F3F4F6;cursor:pointer;transition:background-color .18s ease;">
+<input autocomplete="off" data-cg-required="1" style="width:18px;height:18px;margin:3px 0 0;flex:0 0 auto;accent-color:#F97316;cursor:pointer;" type="checkbox"/>
+<span style="color:#374151 !important;font-size:16px;line-height:1.55;flex:1;min-width:0;">I can follow creative briefs.</span>
+</label>
+
+<label onmouseout="this.style.background='transparent';" onmouseover="this.style.background='#FFF7ED';" style="display:flex;align-items:flex-start;gap:12px;padding:10px 8px;border-bottom:1px solid #F3F4F6;cursor:pointer;transition:background-color .18s ease;">
+<input autocomplete="off" data-cg-required="1" style="width:18px;height:18px;margin:3px 0 0;flex:0 0 auto;accent-color:#F97316;cursor:pointer;" type="checkbox"/>
+<span style="color:#374151 !important;font-size:16px;line-height:1.55;flex:1;min-width:0;">I can follow brand guidelines.</span>
+</label>
+
+<label onmouseout="this.style.background='transparent';" onmouseover="this.style.background='#FFF7ED';" style="display:flex;align-items:flex-start;gap:12px;padding:10px 8px;border-bottom:1px solid #F3F4F6;cursor:pointer;transition:background-color .18s ease;">
+<input autocomplete="off" data-cg-required="1" style="width:18px;height:18px;margin:3px 0 0;flex:0 0 auto;accent-color:#F97316;cursor:pointer;" type="checkbox"/>
+<span style="color:#374151 !important;font-size:16px;line-height:1.55;flex:1;min-width:0;">I can collaborate with creative and marketing teams.</span>
+</label>
+
+<label onmouseout="this.style.background='transparent';" onmouseover="this.style.background='#FFF7ED';" style="display:flex;align-items:flex-start;gap:12px;padding:10px 8px;border-bottom:1px solid #F3F4F6;cursor:pointer;transition:background-color .18s ease;">
+<input autocomplete="off" data-cg-required="1" style="width:18px;height:18px;margin:3px 0 0;flex:0 0 auto;accent-color:#F97316;cursor:pointer;" type="checkbox"/>
+<span style="color:#374151 !important;font-size:16px;line-height:1.55;flex:1;min-width:0;">I can organize project files properly.</span>
+</label>
+
+<label onmouseout="this.style.background='transparent';" onmouseover="this.style.background='#FFF7ED';" style="display:flex;align-items:flex-start;gap:12px;padding:10px 8px;border-bottom:1px solid #F3F4F6;cursor:pointer;transition:background-color .18s ease;">
+<input autocomplete="off" data-cg-required="1" style="width:18px;height:18px;margin:3px 0 0;flex:0 0 auto;accent-color:#F97316;cursor:pointer;" type="checkbox"/>
+<span style="color:#374151 !important;font-size:16px;line-height:1.55;flex:1;min-width:0;">I maintain project backups.</span>
+</label>
+
+<label onmouseout="this.style.background='transparent';" onmouseover="this.style.background='#FFF7ED';" style="display:flex;align-items:flex-start;gap:12px;padding:10px 8px;border-bottom:1px solid #F3F4F6;cursor:pointer;transition:background-color .18s ease;">
+<input autocomplete="off" data-cg-required="1" style="width:18px;height:18px;margin:3px 0 0;flex:0 0 auto;accent-color:#F97316;cursor:pointer;" type="checkbox"/>
+<span style="color:#374151 !important;font-size:16px;line-height:1.55;flex:1;min-width:0;">I can demonstrate my work through a portfolio.</span>
+</label>
+
+<label onmouseout="this.style.background='transparent';" onmouseover="this.style.background='#FFF7ED';" style="display:flex;align-items:flex-start;gap:12px;padding:10px 8px;border-bottom:1px solid #F3F4F6;cursor:pointer;transition:background-color .18s ease;">
+<input autocomplete="off" data-cg-required="1" style="width:18px;height:18px;margin:3px 0 0;flex:0 0 auto;accent-color:#F97316;cursor:pointer;" type="checkbox"/>
+<span style="color:#374151 !important;font-size:16px;line-height:1.55;flex:1;min-width:0;">I can work the 7:00 PM – 4:00 AM night-shift schedule.</span>
+</label>
+
+<label onmouseout="this.style.background='transparent';" onmouseover="this.style.background='#FFF7ED';" style="display:flex;align-items:flex-start;gap:12px;padding:10px 8px;border-bottom:1px solid #F3F4F6;cursor:pointer;transition:background-color .18s ease;">
+<input autocomplete="off" data-cg-required="1" style="width:18px;height:18px;margin:3px 0 0;flex:0 0 auto;accent-color:#F97316;cursor:pointer;" type="checkbox"/>
+<span style="color:#374151 !important;font-size:16px;line-height:1.55;flex:1;min-width:0;">I understand this is an office-based role.</span>
+</label>
+
+<div>
+
+<h3 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:18px;line-height:1.4;font-weight:700;color:#1F2937 !important;margin:18px 0 8px;" class="as-h4">RELEVANT ADVANTAGES:</h3>
+</div>
+
+<label onmouseout="this.style.background='transparent';" onmouseover="this.style.background='#FFF7ED';" style="display:flex;align-items:flex-start;gap:12px;padding:10px 8px;border-bottom:1px solid #F3F4F6;cursor:pointer;transition:background-color .18s ease;">
+<input autocomplete="off" style="width:18px;height:18px;margin:3px 0 0;flex:0 0 auto;accent-color:#F97316;cursor:pointer;" type="checkbox"/>
+<span style="color:#374151 !important;font-size:16px;line-height:1.55;flex:1;min-width:0;">I have Vyond experience.</span>
+</label>
+
+<label onmouseout="this.style.background='transparent';" onmouseover="this.style.background='#FFF7ED';" style="display:flex;align-items:flex-start;gap:12px;padding:10px 8px;border-bottom:1px solid #F3F4F6;cursor:pointer;transition:background-color .18s ease;">
+<input autocomplete="off" style="width:18px;height:18px;margin:3px 0 0;flex:0 0 auto;accent-color:#F97316;cursor:pointer;" type="checkbox"/>
+<span style="color:#374151 !important;font-size:16px;line-height:1.55;flex:1;min-width:0;">I have animation-based explainer experience.</span>
+</label>
+
+<label onmouseout="this.style.background='transparent';" onmouseover="this.style.background='#FFF7ED';" style="display:flex;align-items:flex-start;gap:12px;padding:10px 8px;border-bottom:1px solid #F3F4F6;cursor:pointer;transition:background-color .18s ease;">
+<input autocomplete="off" style="width:18px;height:18px;margin:3px 0 0;flex:0 0 auto;accent-color:#F97316;cursor:pointer;" type="checkbox"/>
+<span style="color:#374151 !important;font-size:16px;line-height:1.55;flex:1;min-width:0;">I know CapCut.</span>
+</label>
+
+<label onmouseout="this.style.background='transparent';" onmouseover="this.style.background='#FFF7ED';" style="display:flex;align-items:flex-start;gap:12px;padding:10px 8px;border-bottom:1px solid #F3F4F6;cursor:pointer;transition:background-color .18s ease;">
+<input autocomplete="off" style="width:18px;height:18px;margin:3px 0 0;flex:0 0 auto;accent-color:#F97316;cursor:pointer;" type="checkbox"/>
+<span style="color:#374151 !important;font-size:16px;line-height:1.55;flex:1;min-width:0;">I know Final Cut Pro.</span>
+</label>
+
+<label onmouseout="this.style.background='transparent';" onmouseover="this.style.background='#FFF7ED';" style="display:flex;align-items:flex-start;gap:12px;padding:10px 8px;border-bottom:1px solid #F3F4F6;cursor:pointer;transition:background-color .18s ease;">
+<input autocomplete="off" style="width:18px;height:18px;margin:3px 0 0;flex:0 0 auto;accent-color:#F97316;cursor:pointer;" type="checkbox"/>
+<span style="color:#374151 !important;font-size:16px;line-height:1.55;flex:1;min-width:0;">I have social-media Video Editing experience.</span>
+</label>
+
+<label onmouseout="this.style.background='transparent';" onmouseover="this.style.background='#FFF7ED';" style="display:flex;align-items:flex-start;gap:12px;padding:10px 8px;border-bottom:1px solid #F3F4F6;cursor:pointer;transition:background-color .18s ease;">
+<input autocomplete="off" style="width:18px;height:18px;margin:3px 0 0;flex:0 0 auto;accent-color:#F97316;cursor:pointer;" type="checkbox"/>
+<span style="color:#374151 !important;font-size:16px;line-height:1.55;flex:1;min-width:0;">I have YouTube Video Editing experience.</span>
+</label>
+
+<label onmouseout="this.style.background='transparent';" onmouseover="this.style.background='#FFF7ED';" style="display:flex;align-items:flex-start;gap:12px;padding:10px 8px;border-bottom:1px solid #F3F4F6;cursor:pointer;transition:background-color .18s ease;">
+<input autocomplete="off" style="width:18px;height:18px;margin:3px 0 0;flex:0 0 auto;accent-color:#F97316;cursor:pointer;" type="checkbox"/>
+<span style="color:#374151 !important;font-size:16px;line-height:1.55;flex:1;min-width:0;">I have promotional campaign experience.</span>
+</label>
+
+<label onmouseout="this.style.background='transparent';" onmouseover="this.style.background='#FFF7ED';" style="display:flex;align-items:flex-start;gap:12px;padding:10px 8px;border-bottom:1px solid #F3F4F6;cursor:pointer;transition:background-color .18s ease;">
+<input autocomplete="off" style="width:18px;height:18px;margin:3px 0 0;flex:0 0 auto;accent-color:#F97316;cursor:pointer;" type="checkbox"/>
+<span style="color:#374151 !important;font-size:16px;line-height:1.55;flex:1;min-width:0;">I have experience in Media, Video Production, Digital Marketing or an Animation Studio.</span>
+</label>
+
+<div>
+
+<h3 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:18px;line-height:1.4;font-weight:700;color:#1F2937 !important;margin:18px 0 8px;" class="as-h4">EXPERIENCE:</h3>
+</div>
+
+<label onmouseout="this.style.background='transparent';" onmouseover="this.style.background='#FFF7ED';" style="display:flex;align-items:flex-start;gap:12px;padding:10px 8px;border-bottom:1px solid #F3F4F6;cursor:pointer;transition:background-color .18s ease;">
+<input autocomplete="off" style="width:18px;height:18px;margin:3px 0 0;flex:0 0 auto;accent-color:#F97316;cursor:pointer;" type="checkbox"/>
+<span style="color:#374151 !important;font-size:16px;line-height:1.55;flex:1;min-width:0;">I meet the verified professional-experience requirement.</span>
+</label>
+</div>
+
+<div aria-atomic="true" aria-live="polite" data-cg-result="1" role="status" style="background:#F9FAFB;border:1px solid #E5E7EB;padding:15px 18px;border-radius:8px;margin:18px 0 0;text-align:center;color:#4B5563 !important;font-size:15px;line-height:1.55;font-weight:600;">Select the core requirements above to check your fit.</div>
+</div>
+</div>
+
+<div style="text-align:center;margin:32px 0;padding:24px 22px;background:#FFFFFF;border:1px solid #E5E7EB;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,0.04);">
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:0 0 12px;text-align:center;">Do Your Video Editing Skills Match the Role?</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.65;color:#4B5563 !important;max-width:700px;margin:0 auto 18px;text-align:center;">If your creative background matches the requirements and you can demonstrate practical Video Editing, motion graphics and storytelling ability, submit your application through Care Guide's interview system.</p>
+
+<div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;">
+<a data-cg-link-motion="primary" href="https://interview.careguidebd.com/" rel="noopener noreferrer" style="font-family:Inter,Arial,Helvetica,sans-serif;display:inline-flex;align-items:center;justify-content:center;background:var(--cg-ve-hover-background,#F97316) !important;color:#FFFFFF !important;text-decoration:none !important;font-weight:700;font-size:16px;line-height:1.2;padding:13px 22px;border-radius:8px;border:1px solid #F97316;box-shadow:var(--cg-ve-hover-box-shadow,0 4px 10px rgba(0,0,0,0.08));transition:all .2s ease;cursor:pointer;box-sizing:border-box;max-width:100%;text-align:center;border-color:var(--cg-ve-hover-border-color,#F97316);transform:var(--cg-ve-hover-transform,translateY(0));" target="_blank">
+                        Apply for Video Editor
+                    </a>
+<a data-cg-link-motion="outline" href="https://careguidebd.com/career/video-editor-night-shift/" style="font-family:Inter,Arial,Helvetica,sans-serif;display:inline-flex;align-items:center;justify-content:center;background:var(--cg-ve-hover-background,#FFFFFF);color:#F97316 !important;text-decoration:none !important;font-weight:600;font-size:15px;line-height:1.2;padding:12px 20px;border:1px solid #F97316;border-radius:8px;transition:all .2s ease;cursor:pointer;box-sizing:border-box;max-width:100%;text-align:center;transform:var(--cg-ve-hover-transform,translateY(0));box-shadow:var(--cg-ve-hover-box-shadow,none);">
+                        View Video Editor Job Details
+                    </a>
+</div>
+</div>
+
+<hr style="border:0;border-top:1px solid #E5E7EB;margin:42px 0;"/>
+
+<div>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">Build Your Video Editing Career at Care Guide</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Care Guide recruits professionals across creative, digital, technology, operational and professional roles in Dhaka, Bangladesh.</p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Video Editors help turn raw creative materials into polished visual content for digital audiences and marketing communication.</p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;">Applicants should choose the role according to their actual creative ability, software skills, portfolio and availability.</p>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#4B5563 !important;margin:0 0 14px;"><a data-cg-link-motion="text" href="/career/" style="font-family:Inter,Arial,Helvetica,sans-serif;color:var(--cg-ve-hover-color,#F97316) !important;text-decoration:var(--cg-ve-hover-text-decoration,none) !important;font-weight:600;transition:all .2s ease;cursor:pointer;box-sizing:border-box;max-width:100%;text-align:center;text-underline-offset:var(--cg-ve-hover-text-underline-offset,3px);">Explore All Care Guide Careers →</a></p>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">Looking for a Different Creative Career?</h2>
+
+<div data-cg-careers="1" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:12px;margin:18px 0 0;"><a data-cg-link-motion="career-card" href="https://careguidebd.com/career/english-speaking-coordinator-night-shift/" style="font-family:Inter,Arial,Helvetica,sans-serif;display:flex;align-items:center;min-height:74px;padding:14px 16px;border:1px solid #E5E7EB;border-left:3px solid #F97316;border-radius:8px;background:var(--cg-ve-hover-background,#FFFFFF);color:var(--cg-ve-hover-color,#374151) !important;text-decoration:none !important;font-weight:600;font-size:15px;line-height:1.4;box-shadow:var(--cg-ve-hover-box-shadow,0 1px 3px rgba(0,0,0,0.03));transition:all .2s ease;cursor:pointer;box-sizing:border-box;min-width:0;border-color:var(--cg-ve-hover-border-color,#E5E7EB);border-left-color:var(--cg-ve-hover-border-left-color,#F97316);transform:var(--cg-ve-hover-transform,translateY(0));">English Speaking Coordinator</a><a data-cg-link-motion="career-card" href="https://careguidebd.com/career/business-development-executive/" style="font-family:Inter,Arial,Helvetica,sans-serif;display:flex;align-items:center;min-height:74px;padding:14px 16px;border:1px solid #E5E7EB;border-left:3px solid #F97316;border-radius:8px;background:var(--cg-ve-hover-background,#FFFFFF);color:var(--cg-ve-hover-color,#374151) !important;text-decoration:none !important;font-weight:600;font-size:15px;line-height:1.4;box-shadow:var(--cg-ve-hover-box-shadow,0 1px 3px rgba(0,0,0,0.03));transition:all .2s ease;cursor:pointer;box-sizing:border-box;min-width:0;border-color:var(--cg-ve-hover-border-color,#E5E7EB);border-left-color:var(--cg-ve-hover-border-left-color,#F97316);transform:var(--cg-ve-hover-transform,translateY(0));">Business Development Executive</a><a data-cg-link-motion="career-card" href="https://careguidebd.com/career/hr-manager/" style="font-family:Inter,Arial,Helvetica,sans-serif;display:flex;align-items:center;min-height:74px;padding:14px 16px;border:1px solid #E5E7EB;border-left:3px solid #F97316;border-radius:8px;background:var(--cg-ve-hover-background,#FFFFFF);color:var(--cg-ve-hover-color,#374151) !important;text-decoration:none !important;font-weight:600;font-size:15px;line-height:1.4;box-shadow:var(--cg-ve-hover-box-shadow,0 1px 3px rgba(0,0,0,0.03));transition:all .2s ease;cursor:pointer;box-sizing:border-box;min-width:0;border-color:var(--cg-ve-hover-border-color,#E5E7EB);border-left-color:var(--cg-ve-hover-border-left-color,#F97316);transform:var(--cg-ve-hover-transform,translateY(0));">HR Manager</a><a data-cg-link-motion="career-card" href="https://careguidebd.com/career/it-specialist/" style="font-family:Inter,Arial,Helvetica,sans-serif;display:flex;align-items:center;min-height:74px;padding:14px 16px;border:1px solid #E5E7EB;border-left:3px solid #F97316;border-radius:8px;background:var(--cg-ve-hover-background,#FFFFFF);color:var(--cg-ve-hover-color,#374151) !important;text-decoration:none !important;font-weight:600;font-size:15px;line-height:1.4;box-shadow:var(--cg-ve-hover-box-shadow,0 1px 3px rgba(0,0,0,0.03));transition:all .2s ease;cursor:pointer;box-sizing:border-box;min-width:0;border-color:var(--cg-ve-hover-border-color,#E5E7EB);border-left-color:var(--cg-ve-hover-border-left-color,#F97316);transform:var(--cg-ve-hover-transform,translateY(0));">IT Specialist</a><a data-cg-link-motion="career-card" href="https://careguidebd.com/career/accountant-bookkeeper/" style="font-family:Inter,Arial,Helvetica,sans-serif;display:flex;align-items:center;min-height:74px;padding:14px 16px;border:1px solid #E5E7EB;border-left:3px solid #F97316;border-radius:8px;background:var(--cg-ve-hover-background,#FFFFFF);color:var(--cg-ve-hover-color,#374151) !important;text-decoration:none !important;font-weight:600;font-size:15px;line-height:1.4;box-shadow:var(--cg-ve-hover-box-shadow,0 1px 3px rgba(0,0,0,0.03));transition:all .2s ease;cursor:pointer;box-sizing:border-box;min-width:0;border-color:var(--cg-ve-hover-border-color,#E5E7EB);border-left-color:var(--cg-ve-hover-border-left-color,#F97316);transform:var(--cg-ve-hover-transform,translateY(0));">Accountant &amp; Bookkeeper</a><a data-cg-link-motion="career-card" href="https://careguidebd.com/career/ai-automation-engineer-night-shift/" style="font-family:Inter,Arial,Helvetica,sans-serif;display:flex;align-items:center;min-height:74px;padding:14px 16px;border:1px solid #E5E7EB;border-left:3px solid #F97316;border-radius:8px;background:var(--cg-ve-hover-background,#FFFFFF);color:var(--cg-ve-hover-color,#374151) !important;text-decoration:none !important;font-weight:600;font-size:15px;line-height:1.4;box-shadow:var(--cg-ve-hover-box-shadow,0 1px 3px rgba(0,0,0,0.03));transition:all .2s ease;cursor:pointer;box-sizing:border-box;min-width:0;border-color:var(--cg-ve-hover-border-color,#E5E7EB);border-left-color:var(--cg-ve-hover-border-left-color,#F97316);transform:var(--cg-ve-hover-transform,translateY(0));">AI Automation Engineer</a><a data-cg-link-motion="career-card" href="https://careguidebd.com/career/backend-developer-night-shift/" style="font-family:Inter,Arial,Helvetica,sans-serif;display:flex;align-items:center;min-height:74px;padding:14px 16px;border:1px solid #E5E7EB;border-left:3px solid #F97316;border-radius:8px;background:var(--cg-ve-hover-background,#FFFFFF);color:var(--cg-ve-hover-color,#374151) !important;text-decoration:none !important;font-weight:600;font-size:15px;line-height:1.4;box-shadow:var(--cg-ve-hover-box-shadow,0 1px 3px rgba(0,0,0,0.03));transition:all .2s ease;cursor:pointer;box-sizing:border-box;min-width:0;border-color:var(--cg-ve-hover-border-color,#E5E7EB);border-left-color:var(--cg-ve-hover-border-left-color,#F97316);transform:var(--cg-ve-hover-transform,translateY(0));">Backend Developer</a><a data-cg-link-motion="career-card" href="https://careguidebd.com/career/full-stack-engineer-night-shift/" style="font-family:Inter,Arial,Helvetica,sans-serif;display:flex;align-items:center;min-height:74px;padding:14px 16px;border:1px solid #E5E7EB;border-left:3px solid #F97316;border-radius:8px;background:var(--cg-ve-hover-background,#FFFFFF);color:var(--cg-ve-hover-color,#374151) !important;text-decoration:none !important;font-weight:600;font-size:15px;line-height:1.4;box-shadow:var(--cg-ve-hover-box-shadow,0 1px 3px rgba(0,0,0,0.03));transition:all .2s ease;cursor:pointer;box-sizing:border-box;min-width:0;border-color:var(--cg-ve-hover-border-color,#E5E7EB);border-left-color:var(--cg-ve-hover-border-left-color,#F97316);transform:var(--cg-ve-hover-transform,translateY(0));">Full Stack Engineer</a><a data-cg-link-motion="career-card" href="https://careguidebd.com/career/devops-engineer-night-shift/" style="font-family:Inter,Arial,Helvetica,sans-serif;display:flex;align-items:center;min-height:74px;padding:14px 16px;border:1px solid #E5E7EB;border-left:3px solid #F97316;border-radius:8px;background:var(--cg-ve-hover-background,#FFFFFF);color:var(--cg-ve-hover-color,#374151) !important;text-decoration:none !important;font-weight:600;font-size:15px;line-height:1.4;box-shadow:var(--cg-ve-hover-box-shadow,0 1px 3px rgba(0,0,0,0.03));transition:all .2s ease;cursor:pointer;box-sizing:border-box;min-width:0;border-color:var(--cg-ve-hover-border-color,#E5E7EB);border-left-color:var(--cg-ve-hover-border-left-color,#F97316);transform:var(--cg-ve-hover-transform,translateY(0));">DevOps Engineer</a><a data-cg-link-motion="career-card" href="https://careguidebd.com/career/frontend-developer-night-shift/" style="font-family:Inter,Arial,Helvetica,sans-serif;display:flex;align-items:center;min-height:74px;padding:14px 16px;border:1px solid #E5E7EB;border-left:3px solid #F97316;border-radius:8px;background:var(--cg-ve-hover-background,#FFFFFF);color:var(--cg-ve-hover-color,#374151) !important;text-decoration:none !important;font-weight:600;font-size:15px;line-height:1.4;box-shadow:var(--cg-ve-hover-box-shadow,0 1px 3px rgba(0,0,0,0.03));transition:all .2s ease;cursor:pointer;box-sizing:border-box;min-width:0;border-color:var(--cg-ve-hover-border-color,#E5E7EB);border-left-color:var(--cg-ve-hover-border-left-color,#F97316);transform:var(--cg-ve-hover-transform,translateY(0));">Frontend Developer</a><a data-cg-link-motion="career-card" href="https://careguidebd.com/career/ui-ux-designer-night-shift/" style="font-family:Inter,Arial,Helvetica,sans-serif;display:flex;align-items:center;min-height:74px;padding:14px 16px;border:1px solid #E5E7EB;border-left:3px solid #F97316;border-radius:8px;background:var(--cg-ve-hover-background,#FFFFFF);color:var(--cg-ve-hover-color,#374151) !important;text-decoration:none !important;font-weight:600;font-size:15px;line-height:1.4;box-shadow:var(--cg-ve-hover-box-shadow,0 1px 3px rgba(0,0,0,0.03));transition:all .2s ease;cursor:pointer;box-sizing:border-box;min-width:0;border-color:var(--cg-ve-hover-border-color,#E5E7EB);border-left-color:var(--cg-ve-hover-border-left-color,#F97316);transform:var(--cg-ve-hover-transform,translateY(0));">UI / UX Designer</a><a data-cg-link-motion="career-card" href="https://careguidebd.com/career/graphic-designer-night-shift/" style="font-family:Inter,Arial,Helvetica,sans-serif;display:flex;align-items:center;min-height:74px;padding:14px 16px;border:1px solid #E5E7EB;border-left:3px solid #F97316;border-radius:8px;background:var(--cg-ve-hover-background,#FFFFFF);color:var(--cg-ve-hover-color,#374151) !important;text-decoration:none !important;font-weight:600;font-size:15px;line-height:1.4;box-shadow:var(--cg-ve-hover-box-shadow,0 1px 3px rgba(0,0,0,0.03));transition:all .2s ease;cursor:pointer;box-sizing:border-box;min-width:0;border-color:var(--cg-ve-hover-border-color,#E5E7EB);border-left-color:var(--cg-ve-hover-border-left-color,#F97316);transform:var(--cg-ve-hover-transform,translateY(0));">Graphic Designer</a><a data-cg-link-motion="career-card" href="https://careguidebd.com/career/video-editor-night-shift/" style="font-family:Inter,Arial,Helvetica,sans-serif;display:flex;align-items:center;min-height:74px;padding:14px 16px;border:1px solid #E5E7EB;border-left:3px solid #F97316;border-radius:8px;background:var(--cg-ve-hover-background,#FFFFFF);color:var(--cg-ve-hover-color,#374151) !important;text-decoration:none !important;font-weight:600;font-size:15px;line-height:1.4;box-shadow:var(--cg-ve-hover-box-shadow,0 1px 3px rgba(0,0,0,0.03));transition:all .2s ease;cursor:pointer;box-sizing:border-box;min-width:0;border-color:var(--cg-ve-hover-border-color,#E5E7EB);border-left-color:var(--cg-ve-hover-border-left-color,#F97316);transform:var(--cg-ve-hover-transform,translateY(0));">Video Editor</a><a data-cg-link-motion="career-card" href="https://careguidebd.com/career/cinematographer/" style="font-family:Inter,Arial,Helvetica,sans-serif;display:flex;align-items:center;min-height:74px;padding:14px 16px;border:1px solid #E5E7EB;border-left:3px solid #F97316;border-radius:8px;background:var(--cg-ve-hover-background,#FFFFFF);color:var(--cg-ve-hover-color,#374151) !important;text-decoration:none !important;font-weight:600;font-size:15px;line-height:1.4;box-shadow:var(--cg-ve-hover-box-shadow,0 1px 3px rgba(0,0,0,0.03));transition:all .2s ease;cursor:pointer;box-sizing:border-box;min-width:0;border-color:var(--cg-ve-hover-border-color,#E5E7EB);border-left-color:var(--cg-ve-hover-border-left-color,#F97316);transform:var(--cg-ve-hover-transform,translateY(0));">Cinematographer</a><a data-cg-link-motion="career-card" href="https://careguidebd.com/career/seo-specialist-night-shift/" style="font-family:Inter,Arial,Helvetica,sans-serif;display:flex;align-items:center;min-height:74px;padding:14px 16px;border:1px solid #E5E7EB;border-left:3px solid #F97316;border-radius:8px;background:var(--cg-ve-hover-background,#FFFFFF);color:var(--cg-ve-hover-color,#374151) !important;text-decoration:none !important;font-weight:600;font-size:15px;line-height:1.4;box-shadow:var(--cg-ve-hover-box-shadow,0 1px 3px rgba(0,0,0,0.03));transition:all .2s ease;cursor:pointer;box-sizing:border-box;min-width:0;border-color:var(--cg-ve-hover-border-color,#E5E7EB);border-left-color:var(--cg-ve-hover-border-left-color,#F97316);transform:var(--cg-ve-hover-transform,translateY(0));">SEO Specialist</a><a data-cg-link-motion="career-card" href="https://careguidebd.com/career/lead-generation-ads-specialist/" style="font-family:Inter,Arial,Helvetica,sans-serif;display:flex;align-items:center;min-height:74px;padding:14px 16px;border:1px solid #E5E7EB;border-left:3px solid #F97316;border-radius:8px;background:var(--cg-ve-hover-background,#FFFFFF);color:var(--cg-ve-hover-color,#374151) !important;text-decoration:none !important;font-weight:600;font-size:15px;line-height:1.4;box-shadow:var(--cg-ve-hover-box-shadow,0 1px 3px rgba(0,0,0,0.03));transition:all .2s ease;cursor:pointer;box-sizing:border-box;min-width:0;border-color:var(--cg-ve-hover-border-color,#E5E7EB);border-left-color:var(--cg-ve-hover-border-left-color,#F97316);transform:var(--cg-ve-hover-transform,translateY(0));">Google Ads Specialist</a><a data-cg-link-motion="career-card" href="https://careguidebd.com/career/content-writer/" style="font-family:Inter,Arial,Helvetica,sans-serif;display:flex;align-items:center;min-height:74px;padding:14px 16px;border:1px solid #E5E7EB;border-left:3px solid #F97316;border-radius:8px;background:var(--cg-ve-hover-background,#FFFFFF);color:var(--cg-ve-hover-color,#374151) !important;text-decoration:none !important;font-weight:600;font-size:15px;line-height:1.4;box-shadow:var(--cg-ve-hover-box-shadow,0 1px 3px rgba(0,0,0,0.03));transition:all .2s ease;cursor:pointer;box-sizing:border-box;min-width:0;border-color:var(--cg-ve-hover-border-color,#E5E7EB);border-left-color:var(--cg-ve-hover-border-left-color,#F97316);transform:var(--cg-ve-hover-transform,translateY(0));">Content Writer</a></div>
+</div>
+
+<hr style="border:0;border-top:1px solid #E5E7EB;margin:42px 0;"/>
+
+<div>
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(24px,3.5vw,30px);line-height:1.25;font-weight:700;color:#1F2937 !important;margin:34px 0 14px;">Frequently Asked Questions About Video Editor Careers at Care Guide</h2>
+
+<div>
+
+<div style="margin:0 0 12px;padding:16px 18px;background:#FFFFFF;border:1px solid #E5E7EB;border-radius:8px;">
+
+<h3 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.4;font-weight:700;color:#1F2937 !important;margin:0 0 8px;">Is Care Guide hiring a Video Editor?</h3>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:15px;line-height:1.65;color:#4B5563 !important;margin:0;">Care Guide has a Video Editor opportunity in Dhaka, Bangladesh focused on professional editing, social media content, YouTube videos, promotional campaigns, motion graphics and animation-based content.</p>
+</div>
+
+<div style="margin:0 0 12px;padding:16px 18px;background:#FFFFFF;border:1px solid #E5E7EB;border-radius:8px;">
+
+<h3 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.4;font-weight:700;color:#1F2937 !important;margin:0 0 8px;">How much Video Editing experience does Care Guide require?</h3>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:15px;line-height:1.65;color:#4B5563 !important;margin:0;">The public role lists 2–3 years of Video Editing industry experience. Relevant Media, Video Production, Digital Marketing or Animation Studio experience is preferred.</p>
+</div>
+
+<div style="margin:0 0 12px;padding:16px 18px;background:#FFFFFF;border:1px solid #E5E7EB;border-radius:8px;">
+
+<h3 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.4;font-weight:700;color:#1F2937 !important;margin:0 0 8px;">Can fresh graduates apply?</h3>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:15px;line-height:1.65;color:#4B5563 !important;margin:0;">The public vacancy contains an eligibility ambiguity because it states both "fresh graduates welcome" and a 2–3 year Video Editing experience requirement. Care Guide should verify the intended eligibility before this page gives an unconditional answer.</p>
+</div>
+
+<div style="margin:0 0 12px;padding:16px 18px;background:#FFFFFF;border:1px solid #E5E7EB;border-radius:8px;">
+
+<h3 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.4;font-weight:700;color:#1F2937 !important;margin:0 0 8px;">Does Care Guide require Adobe Premiere Pro?</h3>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:15px;line-height:1.65;color:#4B5563 !important;margin:0;">Yes. Adobe Premiere Pro proficiency is a core requirement for the Video Editor role.</p>
+</div>
+
+<div style="margin:0 0 12px;padding:16px 18px;background:#FFFFFF;border:1px solid #E5E7EB;border-radius:8px;">
+
+<h3 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.4;font-weight:700;color:#1F2937 !important;margin:0 0 8px;">Does Care Guide require After Effects?</h3>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:15px;line-height:1.65;color:#4B5563 !important;margin:0;">Yes. Adobe After Effects proficiency is part of the requirements.</p>
+</div>
+
+<div style="margin:0 0 12px;padding:16px 18px;background:#FFFFFF;border:1px solid #E5E7EB;border-radius:8px;">
+
+<h3 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.4;font-weight:700;color:#1F2937 !important;margin:0 0 8px;">Do I need Motion Graphics skills?</h3>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:15px;line-height:1.65;color:#4B5563 !important;margin:0;">The role requires a basic understanding of motion graphics and audio syncing.</p>
+</div>
+
+<div style="margin:0 0 12px;padding:16px 18px;background:#FFFFFF;border:1px solid #E5E7EB;border-radius:8px;">
+
+<h3 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.4;font-weight:700;color:#1F2937 !important;margin:0 0 8px;">Is Vyond required?</h3>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:15px;line-height:1.65;color:#4B5563 !important;margin:0;">Vyond experience is listed as preferred, and the role includes creating animation-based explainer content using Vyond or similar platforms.</p>
+</div>
+
+<div style="margin:0 0 12px;padding:16px 18px;background:#FFFFFF;border:1px solid #E5E7EB;border-radius:8px;">
+
+<h3 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.4;font-weight:700;color:#1F2937 !important;margin:0 0 8px;">Does CapCut or Final Cut Pro experience help?</h3>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:15px;line-height:1.65;color:#4B5563 !important;margin:0;">Yes. Working knowledge of other Video Editing software such as CapCut or Final Cut Pro is mentioned as relevant additional knowledge.</p>
+</div>
+
+<div style="margin:0 0 12px;padding:16px 18px;background:#FFFFFF;border:1px solid #E5E7EB;border-radius:8px;">
+
+<h3 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.4;font-weight:700;color:#1F2937 !important;margin:0 0 8px;">What type of video content does the role involve?</h3>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:15px;line-height:1.65;color:#4B5563 !important;margin:0;">The role includes social-media content, YouTube videos, promotional campaign videos and animation-based explainer content.</p>
+</div>
+
+<div style="margin:0 0 12px;padding:16px 18px;background:#FFFFFF;border:1px solid #E5E7EB;border-radius:8px;">
+
+<h3 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.4;font-weight:700;color:#1F2937 !important;margin:0 0 8px;">Is English required?</h3>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:15px;line-height:1.65;color:#4B5563 !important;margin:0;">The public vacancy lists fluent English among its candidate requirements.</p>
+</div>
+
+<div style="margin:0 0 12px;padding:16px 18px;background:#FFFFFF;border:1px solid #E5E7EB;border-radius:8px;">
+
+<h3 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.4;font-weight:700;color:#1F2937 !important;margin:0 0 8px;">What education is required?</h3>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:15px;line-height:1.65;color:#4B5563 !important;margin:0;">The public role lists HSC/A-Level as its education requirement. Candidates should verify the latest official requirement before applying.</p>
+</div>
+
+<div style="margin:0 0 12px;padding:16px 18px;background:#FFFFFF;border:1px solid #E5E7EB;border-radius:8px;">
+
+<h3 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.4;font-weight:700;color:#1F2937 !important;margin:0 0 8px;">Is this an onsite job?</h3>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:15px;line-height:1.65;color:#4B5563 !important;margin:0;">Yes. The Video Editor position is office-based in Dhaka, Bangladesh.</p>
+</div>
+
+<div style="margin:0 0 12px;padding:16px 18px;background:#FFFFFF;border:1px solid #E5E7EB;border-radius:8px;">
+
+<h3 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.4;font-weight:700;color:#1F2937 !important;margin:0 0 8px;">What is the work schedule?</h3>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:15px;line-height:1.65;color:#4B5563 !important;margin:0;">The vacancy is a night shift, 7:00 PM – 4:00 AM (Bangladesh time), Monday through Friday.</p>
+</div>
+
+<div style="margin:0 0 12px;padding:18px;background:#F9FAFB;border:1px solid #E5E7EB;border-left:4px solid #F97316;border-radius:8px;">
+
+<h3 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.4;font-weight:700;color:#1F2937 !important;margin:0 0 8px;">How do I apply?</h3>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:15px;line-height:1.65;color:#4B5563 !important;margin:0;">Candidates who meet the requirements can apply through Care Guide's online interview portal.</p>
+<a data-cg-link-motion="dark" href="https://interview.careguidebd.com/" rel="noopener noreferrer" style="font-family:Inter,Arial,Helvetica,sans-serif;display:inline-flex;align-items:center;justify-content:center;background:var(--cg-ve-hover-background,#1F2937) !important;color:#FFFFFF !important;text-decoration:none !important;font-weight:600;font-size:15px;line-height:1.2;padding:12px 20px;border-radius:7px;border:1px solid #1F2937;transition:all .2s ease;cursor:pointer;box-sizing:border-box;max-width:100%;text-align:center;margin-top:12px;border-color:var(--cg-ve-hover-border-color,#1F2937);transform:var(--cg-ve-hover-transform,translateY(0));box-shadow:var(--cg-ve-hover-box-shadow,none);" target="_blank">
+                            Apply for Video Editor
+                        </a>
+</div>
+</div>
+</div>
+</div>
+<section style="background:#111827 !important;padding:34px 24px;border-radius:12px;margin:38px 0 0;text-align:center;">
+
+<div style="max-width:760px;margin:0 auto;">
+
+<h2 style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:clamp(26px,3.2vw,30px);line-height:1.25;font-weight:700;color:#FFFFFF !important;margin:0 0 12px;">Think This Video Editor Opportunity Fits You?</h2>
+
+<p style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.65;color:#FFFFFF !important;max-width:720px;margin:0 auto 20px;">
+                    You now understand the editing, motion-graphics, storytelling and software skills involved in Care Guide's Video Editor role. If your background matches the requirements and your portfolio demonstrates strong creative work, submit your application.
+                </p>
+
+<div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;">
+<a data-cg-link-motion="primary" href="https://interview.careguidebd.com/" rel="noopener noreferrer" style="font-family:Inter,Arial,Helvetica,sans-serif;display:inline-flex;align-items:center;justify-content:center;background:var(--cg-ve-hover-background,#F97316) !important;color:#FFFFFF !important;text-decoration:none !important;font-weight:700;font-size:16px;line-height:1.2;padding:13px 22px;border-radius:8px;border:1px solid #F97316;box-shadow:var(--cg-ve-hover-box-shadow,0 4px 10px rgba(0,0,0,0.08));transition:all .2s ease;cursor:pointer;box-sizing:border-box;max-width:100%;text-align:center;border-color:var(--cg-ve-hover-border-color,#F97316);transform:var(--cg-ve-hover-transform,translateY(0));" target="_blank">
+                        Start Your Application
+                    </a>
+<a data-cg-link-motion="secondary" href="/career/" style="font-family:Inter,Arial,Helvetica,sans-serif;display:inline-flex;align-items:center;justify-content:center;background:var(--cg-ve-hover-background,#FFFFFF);color:var(--cg-ve-hover-color,#374151) !important;text-decoration:none !important;font-weight:600;font-size:15px;line-height:1.2;padding:12px 20px;border:1px solid #D1D5DB;border-radius:8px;box-shadow:var(--cg-ve-hover-box-shadow,0 2px 6px rgba(0,0,0,0.06));transition:all .2s ease;cursor:pointer;box-sizing:border-box;max-width:100%;text-align:center;border-color:var(--cg-ve-hover-border-color,#D1D5DB);transform:var(--cg-ve-hover-transform,translateY(0));">
+                        Explore All Careers
+                    </a>
+</div>
+</div>
+</section></div>45:["$","div",null,{"className":"bd-wrap","children":["$","div",null,{"className":"tw-row !tw-justify-center","children":[["$","div",null,{"className":"tw-col-lg-8","children":["$","div",null,{"className":"blog-single-items","children":[[["$","div",null,{"className":"blog-thumb bd-thumb","children":["$","img",null,{"src":"/media/images.cottagehome.care/3LBytfkCFAWObWRGAKSQO.jpg","alt":"Start your career as a Video Editor at Care Guide"}]}],["$","div",null,{"className":"blog-content","children":["$","div",null,{"className":"blog-content-text !tw-text-left","children":[["$","h1",null,{"className":"as-h5","children":"Video Editor Jobs in Dhaka, Bangladesh: Build Your Editing & Motion Graphics Career at Care Guide"}],["$","div",null,{"className":"blog-meta","children":[["$","span",null,{"children":["$","a",null,{"href":"#","children":"Video Editing"}]}]," ","- ",["$","span",null,{"children":["By ",["$","$L12",null,{"href":"/","children":"Care Guide"}]]}],[" ","- ",["$","span",null,{"children":["Published ",["$","time",null,{"dateTime":"2026-09-23T18:03:06.387Z","children":"September 24, 2026"}]]}]],[" ","- ",["$","span",null,{"children":["Updated ",["$","time",null,{"dateTime":"2026-12-04T22:17:54.865Z","children":"December 5, 2026"}]]}]]]}],null,["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$46"}}],"$L47","$L48"]}]}]],"$L49"]}]}],"$L4a"]}]}]
+4b:I[99167,["$3","$d","$e","$f","$10","$11"],"default"]
+4c:I[11696,["$3","$d","$e","$f","$10","$11"],"default"]
+47:["$","div",null,{"className":"bd-author !tw-flex !tw-items-center !tw-mt-6 !tw-pt-6","children":[["$","img",null,{"className":"bd-author-img","src":"/media/images.cottagehome.care/xk0g3fJOAqn89npYnBbeg.png","alt":"Care Guide","loading":"lazy","decoding":"async"}],["$","div",null,{"children":[["$","div",null,{"className":"bd-author-name","children":"Care Guide"}],["$","small",null,{"className":"bd-muted","children":["Last updated ","December 5, 2026"]}]]}]]}]
+48:["$","div",null,{"className":"single-blog-social-icon hr-3 !tw-mt-6","children":["$","ul",null,{"children":[["$","li","bi bi-facebook",{"children":["$","a",null,{"href":"https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fcareguidebd.com%2Fblog%2Fvideo-editor-jobs-dhaka%2F","target":"_blank","rel":"noopener noreferrer","children":["$","i",null,{"className":"bi bi-facebook"}]}]}],["$","li","bi bi-twitter",{"children":["$","a",null,{"href":"https://twitter.com/intent/tweet?url=https%3A%2F%2Fcareguidebd.com%2Fblog%2Fvideo-editor-jobs-dhaka%2F&text=Video%20Editor%20Jobs%20in%20Dhaka%2C%20Bangladesh%3A%20Build%20Your%20Editing%20%26%20Motion%20Graphics%20Career%20at%20Care%20Guide","target":"_blank","rel":"noopener noreferrer","children":["$","i",null,{"className":"bi bi-twitter"}]}]}],["$","li","bi bi-linkedin",{"children":["$","a",null,{"href":"https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fcareguidebd.com%2Fblog%2Fvideo-editor-jobs-dhaka%2F","target":"_blank","rel":"noopener noreferrer","children":["$","i",null,{"className":"bi bi-linkedin"}]}]}]]}]}]
+49:["$","$L4b",null,{"blogId":"6ab4145aa3a68aea0e46aa22","initialComments":[]}]
+4a:["$","$L4c",null,{"initialBlogs":[{"_id":"6b12cda1d12451f18509a9a3","title":"How to Choose a BPO Partner in Bangladesh: A 9-Step Checklist","slug":"how-to-choose-a-bpo-partner-in-bangladesh","thumbnail":"/media/images.cottagehome.care/u--DVldEksZFGF0zYzJZ7.jpg","category":"BPO & Outsourcing","metaKeywords":["how to choose a BPO partner in Bangladesh","how to choose a BPO partner","BPO partner checklist","choosing an outsourcing partner Bangladesh","BPO company Bangladesh","BPO vendor evaluation","outsourcing to Bangladesh","BPO pilot"],"date":"December 4, 2026"},{"_id":"6b12cd66d12451f18509a9a2","title":"Healthcare Back Office Outsourcing: A Practical Guide for U.S. Practices and Providers","slug":"healthcare-back-office-outsourcing-guide","thumbnail":"/media/images.cottagehome.care/10WYlwCg0U7yK4a8g4bBm.jpg","category":"BPO & Outsourcing","metaKeywords":["healthcare back office outsourcing","healthcare back office","healthcare back office support services","healthcare BPO","healthcare administrative support","medical back office outsourcing","healthcare BPO Bangladesh","back office support for physicians","healthcare data privacy"],"date":"December 4, 2026"},{"_id":"6b12cd07d12451f18509a9a1","title":"How to Choose a BPO Company in Dhaka, Bangladesh","slug":"bpo-company-in-dhaka-bangladesh","thumbnail":"/media/images.cottagehome.care/0Y5SDaAqQvvN2mtCGfPM2.jpg","category":"BPO & Outsourcing","metaKeywords":["BPO company in Dhaka","BPO company in Bangladesh","BPO service in Bangladesh","back office outsourcing Bangladesh","back office support Bangladesh","BPO services Dhaka","outsourcing company Dhaka","Care Guide BPO"],"date":"December 4, 2026"},{"_id":"6ab699ada6abe76c4140dede","title":"How to Become an English Speaking Coordinator in Bangladesh","slug":"how-to-become-english-speaking-coordinator-bangladesh","thumbnail":"/media/images.cottagehome.care/FUKPrEQT25He4EgnKPwig.webp","category":"Career Guide","metaKeywords":["english speaking coordinator","english speaking coordinator bangladesh","coordinator jobs in dhaka","english speaking jobs in dhaka","coordinator career guide","care coordinator bangladesh","communication skills for coordinator","coordinator interview preparation","night shift jobs in dhaka","how to become a coordinator","english communication jobs","client coordination skills"],"date":"December 4, 2026"},{"_id":"6ab42a80a3a68aea0e46aa28","title":"Content Writer Jobs in Dhaka, Bangladesh: Build Your SEO Content Career at Care Guide","slug":"content-writer-jobs-dhaka","thumbnail":"/media/images.cottagehome.care/tOaabE0ByLEsb8bEcPqU9.jpg","category":"Content Writing & SEO Content","metaKeywords":["Content Writer jobs in Dhaka","SEO content writer jobs Bangladesh","content writing jobs Dhaka","SEO writing careers","keyword research","search intent","on-page SEO","E-E-A-T","Ahrefs","SEMrush","content optimization","content strategy","B2B content writing","healthcare content writing","night shift content writer jobs","Care Guide careers"],"date":"December 4, 2026"},{"_id":"6ab428b6a3a68aea0e46aa27","title":"Cinematographer Jobs in Dhaka, Bangladesh: Build Your Visual Storytelling Career at Care Guide","slug":"cinematographer-jobs-dhaka","thumbnail":"/media/images.cottagehome.care/pBZV6p-s-A1f7MJb7roTM.jpg","category":"Cinematography & Visual Storytelling","metaKeywords":["Cinematographer jobs in Dhaka","cinematography jobs Bangladesh","videographer jobs Dhaka","camera operator jobs","lighting jobs","visual storytelling careers","film production jobs Bangladesh","camera framing","composition","gimbal operator","studio production","on-location filming","night shift creative jobs","Care Guide careers"],"date":"December 4, 2026"},{"_id":"6ab423e0a3a68aea0e46aa26","title":"Google Ads & PPC Specialist Jobs in Dhaka, Bangladesh: Build Your Performance Marketing Career at Care Guide","slug":"google-ads-specialist-jobs-dhaka","thumbnail":"/media/images.cottagehome.care/6whIvqN6VAmvb6aUmVpaT.jpg","category":"Paid Media & Performance Marketing","metaKeywords":["Google Ads Specialist jobs in Dhaka","PPC jobs Bangladesh","performance marketing jobs Dhaka","Meta Ads jobs","Google Search Ads","YouTube Ads","GA4","Google Tag Manager","Meta Pixel","Conversion API","ROAS","CPA","A/B testing","paid media careers","night shift marketing jobs","Care Guide careers"],"date":"December 4, 2026"},{"_id":"6ab4209fa3a68aea0e46aa25","title":"Graphic Designer Jobs in Dhaka, Bangladesh: Build Your Creative Design Career at Care Guide","slug":"graphic-designer-jobs-dhaka","thumbnail":"/media/images.cottagehome.care/7adWJW__UaRLiukcdKoY_.jpg","category":"Graphic Design","metaKeywords":["Graphic Designer jobs in Dhaka","graphic design jobs Bangladesh","Adobe Photoshop jobs","Adobe Illustrator jobs","Adobe InDesign jobs","branding jobs Dhaka","print design jobs","Graphic Designer portfolio","typography","visual composition","social media design","night shift Graphic Designer jobs","Care Guide careers"],"date":"December 3, 2026"},{"_id":"6ab41e92a3a68aea0e46aa24","title":"UI/UX Designer Jobs in Dhaka, Bangladesh: Build Your User Experience Design Career at Care Guide","slug":"ui-ux-designer-jobs-dhaka","thumbnail":"/media/images.cottagehome.care/LmBsnvAysCPUixpGypBQM.jpg","category":"UI/UX Design","metaKeywords":["UI/UX Designer jobs in Dhaka","UI UX design jobs Bangladesh","UI Designer careers","UX Designer careers","Figma jobs Dhaka","UI/UX portfolio","UX case studies","wireframing","prototyping","user research","design systems","responsive design","night shift UI/UX jobs","Care Guide careers"],"date":"December 4, 2026"},{"_id":"6ab41a3fa3a68aea0e46aa23","title":"SEO Specialist Jobs in Dhaka, Bangladesh: Build Your Technical SEO Career at Care Guide","slug":"seo-specialist-jobs-dhaka","thumbnail":"/media/images.cottagehome.care/ZRpZt04T3F490T1swYLz9.jpg","category":"SEO & Organic Search","metaKeywords":["SEO Specialist jobs in Dhaka","technical SEO jobs Bangladesh","SEO careers Bangladesh","Ahrefs","SEMrush","Screaming Frog","Google Analytics GA4","Google Search Console","on-page SEO","ethical link building","SEO portfolio","night shift SEO jobs","Care Guide careers"],"date":"December 4, 2026"},{"_id":"6ab4145aa3a68aea0e46aa22","title":"Video Editor Jobs in Dhaka, Bangladesh: Build Your Editing & Motion Graphics Career at Care Guide","slug":"video-editor-jobs-dhaka","thumbnail":"/media/images.cottagehome.care/3LBytfkCFAWObWRGAKSQO.jpg","category":"Video Editing","metaKeywords":["Video Editor jobs in Dhaka","video editing jobs Bangladesh","Adobe Premiere Pro jobs","After Effects jobs","motion graphics jobs Dhaka","Video Editor portfolio","visual storytelling","social media video editing","YouTube video editing","Vyond animation","night shift Video Editor jobs","Care Guide careers"],"date":"December 4, 2026"},{"_id":"6ab2eb578e63967194d6612b","title":"Frontend Developer Jobs in Dhaka, Bangladesh: Build Your React & Next.js Career at Care Guide","slug":"frontend-developer-jobs-dhaka","thumbnail":"/media/images.cottagehome.care/h3hD0f9vlMacp3v04qnN8.jpg","category":"Frontend Development","metaKeywords":["Frontend Developer jobs in Dhaka","React jobs Dhaka","Next.js jobs Bangladesh","JavaScript jobs","Tailwind CSS jobs","Redux Toolkit jobs","RTK Query","React Query","REST API integration","Postman jobs","responsive web development","frontend careers Bangladesh","Care Guide careers"],"date":"December 4, 2026"},{"_id":"6ab2ea368e63967194d6612a","title":"DevOps Engineer Jobs in Dhaka, Bangladesh: Build Your Cloud & DevOps Career at Care Guide","slug":"devops-engineer-jobs-dhaka","thumbnail":"/media/images.cottagehome.care/GyGyeS9Iq6-eROT3dCReS.jpg","category":"DevOps & Cloud","metaKeywords":["DevOps Engineer jobs in Dhaka","DevOps jobs Bangladesh","AWS jobs Dhaka","Kubernetes jobs","Docker jobs","CI/CD jobs","Terraform jobs","Linux jobs","Cloud Engineer jobs","SRE jobs Bangladesh","GitHub Actions","Infrastructure as Code","DevSecOps careers","Care Guide careers"],"date":"December 4, 2026"},{"_id":"6ab2e88b8e63967194d66129","title":"Full Stack Developer Jobs in Dhaka, Bangladesh: Build Your Full Stack Career at Care Guide","slug":"full-stack-developer-jobs-dhaka","thumbnail":"/media/images.cottagehome.care/tmPz4wjhTZ5CHi2k0qhDG.jpg","category":"Software Development","metaKeywords":["Full Stack Developer jobs in Dhaka","Full Stack Engineer jobs","software developer jobs Bangladesh","React jobs Dhaka","Next.js jobs","Node.js jobs","Python developer jobs","REST API jobs","MongoDB jobs","PostgreSQL jobs","MySQL jobs","Tailwind CSS jobs","Care Guide careers"],"date":"December 3, 2026"},{"_id":"6ab2e63c8e63967194d66128","title":"Backend Developer Jobs in Dhaka, Bangladesh: Build Your Node.js Career at Care Guide","slug":"backend-developer-jobs-dhaka","thumbnail":"/media/images.cottagehome.care/2JHQM6T-oONPx3BeXEler.jpg","category":"Software Development","metaKeywords":["Backend Developer jobs in Dhaka","Node.js jobs Dhaka","backend jobs Bangladesh","TypeScript jobs","Express.js jobs","REST API jobs","MongoDB jobs","PostgreSQL jobs","MySQL jobs","AWS developer jobs","Docker jobs","Git careers","backend engineering","Care Guide careers"],"date":"December 4, 2026"},{"_id":"6ab2e4c38e63967194d66127","title":"AI Automation Engineer Jobs in Dhaka, Bangladesh: Build Your AI & Automation Career at Care Guide","slug":"ai-automation-engineer-jobs-dhaka","thumbnail":"/media/images.cottagehome.care/JAICuXoSChdnXbN5Hu3Nc.jpg","category":"AI & Automation","metaKeywords":["AI Automation Engineer jobs in Dhaka","AI jobs Bangladesh","automation engineer jobs","Python jobs Dhaka","n8n jobs","workflow automation careers","AI/ML jobs","API integration jobs","RPA jobs","UiPath careers","Zapier automation","Make automation","Care Guide careers"],"date":"December 4, 2026"},{"_id":"6ab2e31c8e63967194d66126","title":"Accountant & Bookkeeper Jobs in Dhaka, Bangladesh: Build Your Finance Career at Care Guide","slug":"accountant-bookkeeper-jobs-dhaka","thumbnail":"/media/images.cottagehome.care/Kb_eXgIMPXefGRlyWLZig.jpg","category":"Accounting & Finance","metaKeywords":["Accountant jobs in Dhaka","Bookkeeper jobs Dhaka","accounting jobs Bangladesh","bookkeeping careers","QuickBooks jobs Dhaka","Excel accounting jobs","Accounts Payable jobs","Accounts Receivable jobs","payroll jobs Dhaka","bank reconciliation","finance careers Bangladesh","Care Guide careers"],"date":"December 3, 2026"},{"_id":"6ab2e1878e63967194d66125","title":"IT Specialist & IT Support Jobs in Dhaka, Bangladesh: Build Your IT Career at Care Guide","slug":"it-specialist-jobs-dhaka","thumbnail":"/media/images.cottagehome.care/y-DtcQIJQ35onyow6Vchp.jpg","category":"IT & Technology","metaKeywords":["IT Specialist jobs in Dhaka","IT support jobs Dhaka","IT jobs Bangladesh","helpdesk jobs Dhaka","networking jobs Bangladesh","hardware support jobs","Windows support","macOS support","TCP/IP","DNS","DHCP","IT security","Care Guide careers"],"date":"December 3, 2026"},{"_id":"6ab2ddbe8e63967194d66124","title":"HR Manager Jobs in Dhaka, Bangladesh: Build Your HR Career at Care Guide","slug":"hr-manager-jobs-dhaka","thumbnail":"/media/images.cottagehome.care/m4XkYSiDCPDRYd1r9V5JP.jpg","category":"Human Resources","metaKeywords":["HR Manager jobs in Dhaka","HR jobs Bangladesh","Human Resources careers","recruitment jobs Dhaka","employee relations","HR operations","Bangladesh Labor Law","HRIS jobs","HR Manager careers","Care Guide careers"],"date":"December 3, 2026"},{"_id":"6ab2d5eaa53e0c64ffc355f5","title":"Business Development Executive Jobs in Dhaka, Bangladesh: Build Your U.S. Market Career at Care Guide","slug":"business-development-jobs-dhaka","thumbnail":"/media/images.cottagehome.care/Iy6qfGTQ6apq0gxaYAgPQ.jpg","category":"Business Development","metaKeywords":["business development jobs in Dhaka","Business Development Executive jobs","business development jobs Bangladesh","U.S. market research jobs","lead generation jobs Dhaka","healthcare business development","homecare business development","B2B lead generation","CRM jobs Dhaka","market research careers","Care Guide careers"],"date":"December 4, 2026"},{"_id":"6ab2c590e54e10f1f704b118","title":"Entry-Level & Fresher Jobs in Dhaka, Bangladesh: Start Your Career at Care Guide","slug":"entry-level-jobs-dhaka","thumbnail":"/media/images.cottagehome.care/pZEpS7mUWaXLHQuH2GITI.jpg","category":"Entry-Level Careers","metaKeywords":["entry-level jobs in Dhaka","fresher jobs Dhaka","fresher jobs Bangladesh","English Speaking Coordinator jobs","jobs after HSC","A-Level jobs Dhaka","first job in Dhaka","night shift jobs Dhaka","office jobs Dhaka","Care Guide careers"],"date":"December 4, 2026"},{"_id":"6a0b3585863c4c456e19318b","title":"The Humans Behind the Screens: Meet Our Back-Office Coordinators","slug":"the-humans-behind-the-screens-meet-our-care-coordinators","thumbnail":"/media/res.cloudinary.com/di3wwp9s0/image/upload/v1779119362/Care_Guide_Blog/rwfabjqi1eohfqbmphog.webp","category":"People & Culture","metaKeywords":["back-office coordinators","Care Guide","BPO Bangladesh","back office support","people and culture","Dhaka team","remote operations support"],"date":"December 4, 2026"},{"_id":"6a0b33c6863c4c456e19318a","title":"From Spreadsheets to Smart Systems: How We Support Our Clients","slug":"from-spreadsheets-to-smart-systems-how-we-support-home-care","thumbnail":"/media/images.cottagehome.care/6wSZGT2GobuLyc2cUFX2i.jpg","category":"Innovation","metaKeywords":["back office support","BPO Bangladesh","smart systems","Care Guide","data management","remote support","business process outsourcing","workflow management"],"date":"December 4, 2026"},{"_id":"6a077f3783e2a42848b4bd02","title":"A Day in the Life at Care Guide: More Than Just Passion","slug":"a-day-in-the-life-at-care-guide-more-than-just-passion","thumbnail":"/media/res.cloudinary.com/di3wwp9s0/image/upload/v1778875411/Care_Guide_Blog/qfw0qcbcgvlzyrqlcoex.webp","category":"INSIDE CARE GUIDE","metaKeywords":["Care Guide","BPO company","back office support","work culture","team life","Dhaka","overnight shifts","BPO Bangladesh"],"date":"December 4, 2026"}]}]

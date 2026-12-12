@@ -1,0 +1,27 @@
+{
+  "name": "careguidebd-local",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Fully offline local reproduction of https://careguidebd.com/ plus the reverse-engineering and verification toolchain used to build it.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "mirror": "node scripts/mirror.mjs",
+    "localize": "node scripts/localize.mjs",
+    "fetch-api": "node scripts/fetch-api.mjs",
+    "refresh": "node scripts/refresh.mjs",
+    "render": "node scripts/render.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "functional": "node scripts/functional.mjs",
+    "compare": "node scripts/compare.mjs",
+    "verify": "node scripts/smoke.mjs && node scripts/functional.mjs",
+    "offline": "node scripts/offline.mjs"
+  },
+  "devDependencies": {
+    "puppeteer-core": "26.1.0"
+  }
+}

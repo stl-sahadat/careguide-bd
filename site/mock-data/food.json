@@ -1,0 +1,218 @@
+[
+  {
+    "_id": "6a10774bc4e1ddb9ea2925ca",
+    "name": "Oreo Baked Cheese Cake - Arabika",
+    "image": "/media/res.cloudinary.com/di3wwp9s0/image/upload/v1779463986/Care_Guide_Food/a9but3hcjdgphgo6uruz.jpg",
+    "description": "1 Pcs",
+    "createdAt": "2026-05-22T15:33:31.842Z",
+    "category": "Dessert"
+  },
+  {
+    "_id": "6a10772bc4e1ddb9ea2925c9",
+    "name": "Chocolate Pastry - Arabika",
+    "image": "/media/res.cloudinary.com/di3wwp9s0/image/upload/v1779463962/Care_Guide_Food/ckwellsyacmtcwd29227.jpg",
+    "description": "1 Pcs",
+    "createdAt": "2026-05-22T15:32:59.380Z",
+    "category": "Dessert"
+  },
+  {
+    "_id": "6a107712c4e1ddb9ea2925c8",
+    "name": "Brownie - Arabika",
+    "image": "/media/res.cloudinary.com/di3wwp9s0/image/upload/v1779463936/Care_Guide_Food/mqxq7jpt3lkomrdtrjy9.jpg",
+    "description": "2 Pcs",
+    "createdAt": "2026-05-22T15:32:34.819Z",
+    "category": "Dessert"
+  },
+  {
+    "_id": "6a107674c4e1ddb9ea2925c6",
+    "name": "Polao Roast Kabab - Pagla Buburchi",
+    "image": "/media/res.cloudinary.com/di3wwp9s0/image/upload/v1779463748/Care_Guide_Food/b7jvc8wwnypwafwerspv.jpg",
+    "description": "1:1 Polao, Chicken Roast, Jali kebab",
+    "createdAt": "2026-05-22T15:29:56.108Z",
+    "category": "Rice Items"
+  },
+  {
+    "_id": "6a1074fdc4e1ddb9ea2925c4",
+    "name": "Shorisha Beef Khichuri - Pagla Baburchi",
+    "image": "/media/res.cloudinary.com/di3wwp9s0/image/upload/v1779463362/Care_Guide_Food/timyelgh42i9ap07g3m2.jpg",
+    "description": "1:1 Served with delectable fried eggplant and poached egg",
+    "createdAt": "2026-05-22T15:23:41.050Z",
+    "category": "Rice Items"
+  },
+  {
+    "_id": "6a1074bbc4e1ddb9ea2925c3",
+    "name": "Shorisha Chicken Khichuri - Pagla Baburchi",
+    "image": "/media/res.cloudinary.com/di3wwp9s0/image/upload/v1779463261/Care_Guide_Food/bph5w1n74kewxybz85kb.jpg",
+    "description": "1:1 Served with delectable fried eggplant and poached egg",
+    "createdAt": "2026-05-22T15:22:35.379Z",
+    "category": "Rice Items"
+  },
+  {
+    "_id": "6a10737ec4e1ddb9ea2925c0",
+    "name": "Set Menu 3 - Boomers Cafe",
+    "image": "/media/res.cloudinary.com/di3wwp9s0/image/upload/v1779462989/Care_Guide_Food/lghynqgqdtublx5fvudi.jpg",
+    "description": "Choice of any 4 curry with fried rice",
+    "createdAt": "2026-05-22T15:17:18.877Z",
+    "category": "Set Menu"
+  },
+  {
+    "_id": "6a1072f9c4e1ddb9ea2925be",
+    "name": "Chef's Special Alfresco Chowmein - Alfresco",
+    "image": "/media/res.cloudinary.com/di3wwp9s0/image/upload/v1779462848/Care_Guide_Food/yuv2uemqanemv4j4cf2j.jpg",
+    "description": "1:2 Stir fried noodles prepared with mixed meat, vegetables and sauce",
+    "createdAt": "2026-05-22T15:15:05.020Z",
+    "category": "Chinese / Noodles"
+  },
+  {
+    "_id": "6a10727ec4e1ddb9ea2925bd",
+    "name": "Taste of Thai - Alfresco",
+    "image": "/media/res.cloudinary.com/di3wwp9s0/image/upload/v1779462779/Care_Guide_Food/tlhabcmvi1uclymu49dk.jpg",
+    "description": "1:1 consists of thai clear soup, vegtable fried rice, thai basil chicken, cucumber salad and iced tea",
+    "createdAt": "2026-05-22T15:13:02.367Z",
+    "category": "Thai Food"
+  },
+  {
+    "_id": "6a1071bfc4e1ddb9ea2925bc",
+    "name": "Combo 1 - Chillox",
+    "image": "/media/res.cloudinary.com/di3wwp9s0/image/upload/v1779462560/Care_Guide_Food/twnrt961hvld88n4twaj.jpg",
+    "description": "Regular chicken burger and regular french fries",
+    "createdAt": "2026-05-22T15:09:51.353Z",
+    "category": "Fast Food Combo"
+  },
+  {
+    "_id": "6a107179c4e1ddb9ea2925bb",
+    "name": "Chicken Cheese Blast - Chillox",
+    "image": "/media/res.cloudinary.com/di3wwp9s0/image/upload/v1779462491/Care_Guide_Food/wdapasl7pkov2moqwd0i.jpg",
+    "description": "Regular",
+    "createdAt": "2026-05-22T15:08:41.714Z",
+    "category": "Burger"
+  },
+  {
+    "_id": "6a1070d3c4e1ddb9ea2925ba",
+    "name": "Mezzan Set Meal - Mezzan Haile Aaiun",
+    "image": "/media/res.cloudinary.com/di3wwp9s0/image/upload/v1779462305/Care_Guide_Food/enw43ubjjrmr8efiloru.jpg",
+    "description": "1:1 Consists of mezzan gosht, chonar dal with choice of 1 hari bhaat",
+    "createdAt": "2026-05-22T15:05:55.456Z",
+    "category": "Set Menu"
+  },
+  {
+    "_id": "6a1070d3c4e1ddb9ea2925b9",
+    "name": "Mezzan Khichuri - Mezzan Haile Aaiun",
+    "image": "/media/res.cloudinary.com/di3wwp9s0/image/upload/v1779462218/Care_Guide_Food/enlq9utsmujlzaalfoyc.jpg",
+    "description": "Authentic chatgaiya delicacy prepared with their traditional mezzan beef",
+    "createdAt": "2026-05-22T15:05:55.456Z",
+    "category": "Rice Items"
+  },
+  {
+    "_id": "6a106ef1c4e1ddb9ea2925b6",
+    "name": "Cheese Crispy Burger - BFC",
+    "image": "/media/res.cloudinary.com/di3wwp9s0/image/upload/v1779461765/Care_Guide_Food/ebtx0qjttnl1lfkof2ku.jpg",
+    "description": "Regular",
+    "createdAt": "2026-05-22T14:57:53.665Z",
+    "category": "Burger"
+  },
+  {
+    "_id": "6a106ef1c4e1ddb9ea2925b7",
+    "name": "Combo 1 - BFC",
+    "image": "/media/res.cloudinary.com/di3wwp9s0/image/upload/v1779461804/Care_Guide_Food/onhtstkdvmigcub9qd5t.jpg",
+    "description": "2 pcs of crispy fried chicken, 1 pepsi, 1 french fry",
+    "createdAt": "2026-05-22T14:57:53.665Z",
+    "category": "Fast Food Combo"
+  },
+  {
+    "_id": "6a106cf5c4e1ddb9ea2925b1",
+    "name": "Set Meal 2 - Pizzaburg",
+    "image": "/media/res.cloudinary.com/di3wwp9s0/image/upload/v1779461299/Care_Guide_Food/wcujpgkcvqzfppnimxvl.jpg",
+    "description": "1:1 - Consists of mildly spiced rice, 1 pc creamed chicken steak, red chili chicken, sausage vegetable curry & garden salad",
+    "createdAt": "2026-05-22T14:49:25.405Z",
+    "category": "Set Menu"
+  },
+  {
+    "_id": "6a106cf5c4e1ddb9ea2925b2",
+    "name": "Set Meal 3 - Pizzaburg",
+    "image": "/media/res.cloudinary.com/di3wwp9s0/image/upload/v1779461326/Care_Guide_Food/d9fso6lyo3oqds3mhvts.jpg",
+    "description": "1:1 - Consists of mild spicy rice, turkish steak, chicken shish kebab, red chili chicken, sausage, vegetable curry & garden salad",
+    "createdAt": "2026-05-22T14:49:25.405Z",
+    "category": "Set Menu"
+  },
+  {
+    "_id": "6a106cf5c4e1ddb9ea2925ae",
+    "name": "Premium Platter 2 - Pizzaburg",
+    "image": "/media/res.cloudinary.com/di3wwp9s0/image/upload/v1779461220/Care_Guide_Food/lkpiug2eulhwcbxwwyg9.jpg",
+    "description": "1:1",
+    "createdAt": "2026-05-22T14:49:25.405Z",
+    "category": "Platter"
+  },
+  {
+    "_id": "6a106cf5c4e1ddb9ea2925ab",
+    "name": "BBQ Meat Machine - Pizzaburg",
+    "image": "/media/res.cloudinary.com/di3wwp9s0/image/upload/v1779461124/Care_Guide_Food/yeti3rcqqln9klzqwhp6.jpg",
+    "description": "Small",
+    "createdAt": "2026-05-22T14:49:25.405Z",
+    "category": "Pizza"
+  },
+  {
+    "_id": "6a106cf5c4e1ddb9ea2925ad",
+    "name": "Sausage Carnival - Pizzaburg",
+    "image": "/media/res.cloudinary.com/di3wwp9s0/image/upload/v1779461190/Care_Guide_Food/lvxhuizdxwqfa34iytia.jpg",
+    "description": "Small",
+    "createdAt": "2026-05-22T14:49:25.405Z",
+    "category": "Pizza"
+  },
+  {
+    "_id": "6a106cf5c4e1ddb9ea2925ac",
+    "name": "Meat Masala - Pizzaburg",
+    "image": "/media/res.cloudinary.com/di3wwp9s0/image/upload/v1779461164/Care_Guide_Food/jkqznyco4t4kpersxjax.jpg",
+    "description": "Small",
+    "createdAt": "2026-05-22T14:49:25.405Z",
+    "category": "Pizza"
+  },
+  {
+    "_id": "6a106cf5c4e1ddb9ea2925b0",
+    "name": "Set Meal 1 - Pizzaburg",
+    "image": "/media/res.cloudinary.com/di3wwp9s0/image/upload/v1779461280/Care_Guide_Food/ep4bx9banizjjpdvs0er.jpg",
+    "description": "1:1 - Consists of mild spicy rice, red chili chicken, 1 pc chicken sheek kebab, sausage vegetable curry & garden salad",
+    "createdAt": "2026-05-22T14:49:25.405Z",
+    "category": "Set Menu"
+  },
+  {
+    "_id": "6a106cf5c4e1ddb9ea2925af",
+    "name": "Volcanic Burger - Pizzaburg",
+    "image": "/media/res.cloudinary.com/di3wwp9s0/image/upload/v1779461249/Care_Guide_Food/wkg1lldkrwnac4noo2ys.jpg",
+    "description": "Regular\n",
+    "createdAt": "2026-05-22T14:49:25.405Z",
+    "category": "Burger"
+  },
+  {
+    "_id": "6a106b29c4e1ddb9ea2925aa",
+    "name": "Basmati Kacchi Half and Borhani (With choice of jorda/firni) - Sultan's Dine",
+    "image": "/media/res.cloudinary.com/di3wwp9s0/image/upload/v1779460828/Care_Guide_Food/cvsbxincvwdlqpzebj6v.jpg",
+    "description": "1:1 Set Meal",
+    "createdAt": "2026-05-22T14:41:45.336Z",
+    "category": "Rice Items"
+  },
+  {
+    "_id": "6a106b29c4e1ddb9ea2925a9",
+    "name": "Mutton Tehari - Sultan's Dine",
+    "image": "/media/res.cloudinary.com/di3wwp9s0/image/upload/v1779460763/Care_Guide_Food/pgpmlmyexi9zhksgw8x1.jpg",
+    "description": "1:1 Mutton tehari from Sultan's Dine",
+    "createdAt": "2026-05-22T14:41:45.336Z",
+    "category": "Rice Items"
+  },
+  {
+    "_id": "6a106a09c4e1ddb9ea2925a8",
+    "name": "Achari Rice with Katsu Chicken - Madchef",
+    "image": "/media/res.cloudinary.com/di3wwp9s0/image/upload/v1779460533/Care_Guide_Food/r5fep2ezkihivzbtuo7n.jpg",
+    "description": "1:1 Consists of Achari fried rice and katsu chicken",
+    "createdAt": "2026-05-22T14:36:57.641Z",
+    "category": "Rice Items"
+  },
+  {
+    "_id": "6a106583de2b49f5b8f85429",
+    "name": "Basmati Kacchi - Sultan's Dine",
+    "image": "/media/res.cloudinary.com/di3wwp9s0/image/upload/v1779459446/Care_Guide_Food/r0beersqj8buojafkynk.jpg",
+    "description": "1:1 Kacchi\n",
+    "createdAt": "2026-05-22T14:17:39.036Z",
+    "category": "Rice Items"
+  }
+]

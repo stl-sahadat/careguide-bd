@@ -1,0 +1,76 @@
+{
+  "faqs": [
+    {
+      "_id": "6a0e14c74aab7c0df15b3da9",
+      "question": "What transportation support does Care Guide offer?",
+      "answer": "Care Guide provides a transportation allowance as part of its employee benefits package. This gives employees the flexibility to choose the transportation option that best suits their needs and schedule. In addition to the allowance, we offer a competitive compensation package designed to support our team's overall well-being and professional growth.",
+      "category": "Compensation & Benefits",
+      "order": 1,
+      "createdAt": "2026-05-20T20:08:39.259Z",
+      "updatedAt": "2026-07-21T13:50:09.120Z"
+    },
+    {
+      "_id": "6a0e173c4aab7c0df15b3dae",
+      "question": "What is the long-term plan at Care Guide?",
+      "answer": "Care Guide believes in long-term career growth and internal development. Many of our managers, supervisors, and team in-charges started from entry-level positions and gradually earned their current roles through dedication, performance, and consistency. Today, many of them hold strong positions with competitive salary packages that typically require 5–7 years of experience and higher educational backgrounds in other companies. We focus more on skills, performance, discipline, and growth potential rather than only degrees or previous titles.",
+      "category": "Company Vision & Culture",
+      "order": 1,
+      "createdAt": "2026-05-20T20:19:08.832Z"
+    },
+    {
+      "_id": "6a0e1e844aab7c0df15b3db3",
+      "question": "What services does Care Guide provide?",
+      "answer": "Care Guide offers Web Development, Digital Marketing, SEO, Back Office Support, Virtual Assistance, Data Entry, and Image/Video Editing services to help businesses improve efficiency and grow faster.",
+      "category": "Hiring & Career Growth",
+      "order": 1,
+      "createdAt": "2026-05-20T20:50:12.227Z",
+      "updatedAt": "2026-07-21T13:57:29.370Z"
+    },
+    {
+      "_id": "6a0e0e76a3dda879c896e46f",
+      "question": "Which industries does Care Guide work with?",
+      "answer": "We support businesses across multiple industries, including healthcare agencies, training institutes and service-based businesses.",
+      "category": "Hiring & Career Growth",
+      "order": 2,
+      "createdAt": "2026-05-20T19:41:42.222Z",
+      "updatedAt": "2026-07-21T13:59:00.738Z"
+    },
+    {
+      "_id": "6a0e15954aab7c0df15b3dac",
+      "question": "How do I start my career with Care Guide?",
+      "answer": "Visit our Careers page and explore current job openings. Once you find a position that matches your skills and interests, submit your application online. Our recruitment team will review your application and contact qualified candidates regarding the next steps.",
+      "category": "Hiring & Career Growth",
+      "order": 2,
+      "createdAt": "2026-05-20T20:12:05.421Z",
+      "updatedAt": "2026-07-21T13:58:06.056Z"
+    },
+    {
+      "_id": "6a0e14c74aab7c0df15b3dab",
+      "question": "What holidays do Care Guide employees receive?",
+      "answer": "Care Guide primarily supports clients in the U.S. healthcare industry. To ensure consistent service and align with client operations, we follow the U.S. business calendar rather than the Bangladesh Government holiday schedule. Employees receive major U.S. federal holidays, including New Year's Day, Memorial Day, Independence Day, Labor Day, Thanksgiving Day, and Christmas Day. This approach helps us maintain seamless support for our clients while providing a predictable holiday schedule for our team.",
+      "category": "Compensation & Benefits",
+      "order": 3,
+      "createdAt": "2026-05-20T20:08:39.259Z",
+      "updatedAt": "2026-07-21T13:51:41.454Z"
+    },
+    {
+      "_id": "6a0e1e844aab7c0df15b3db1",
+      "question": "Why is the probation period so long?",
+      "answer": "We fully follow Bangladesh Government labor laws regarding probation policies. Since the work requires detailed training and adaptation, the company also needs sufficient time to evaluate performance, discipline, communication, and long-term potential. This helps both the employee and the company build confidence and trust for long-term growth.",
+      "category": "Hiring & Career Growth",
+      "order": 3,
+      "createdAt": "2026-05-20T20:50:12.227Z",
+      "updatedAt": "2026-07-21T13:58:28.465Z"
+    },
+    {
+      "_id": "6a0e1e844aab7c0df15b3db4",
+      "question": "What qualifications does Care Guide look for in candidates?",
+      "answer": "At Care Guide, we value skills, attitude, and the ability to learn. Many of the skills needed for success are developed through hands-on experience, training, and real-world problem-solving. We focus on communication, responsibility, adaptability, and performance rather than academic qualifications alone. Candidates who demonstrate the right mindset and willingness to grow are encouraged to apply.",
+      "category": "Hiring & Career Growth",
+      "order": 4,
+      "createdAt": "2026-05-20T20:50:12.227Z",
+      "updatedAt": "2026-07-21T13:48:35.265Z"
+    }
+  ],
+  "count": 8
+}
